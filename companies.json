@@ -1,0 +1,270 @@
+[
+ {
+  "id": "blackstone",
+  "name": "Blackstone",
+  "mode": "auto",
+  "careers": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false
+ },
+ {
+  "id": "xtx",
+  "name": "XTX Markets",
+  "mode": "auto",
+  "careers": "https://www.xtxmarkets.com/careers/",
+  "policy": "varies",
+  "quote": "Visa & Immigration Support（列在员工福利中，没有说明是否适用于美国岗位）",
+  "src": "https://www.xtxmarkets.com/careers/",
+  "asks": false
+ },
+ {
+  "id": "citadel",
+  "name": "Citadel",
+  "mode": "third",
+  "careers": "https://www.citadel.com/careers/open-opportunities/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false
+ },
+ {
+  "id": "citsec",
+  "name": "Citadel Securities",
+  "mode": "third",
+  "careers": "https://www.citadelsecurities.com/careers/open-opportunities/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": true
+ },
+ {
+  "id": "point72",
+  "name": "Point72",
+  "mode": "auto",
+  "careers": "https://careers.point72.com/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": true
+ },
+ {
+  "id": "bam",
+  "name": "Balyasny (BAM)",
+  "mode": "browser",
+  "careers": "https://bambusdev.my.site.com/s/",
+  "policy": "intern",
+  "quote": "Do you sponsor work authorization for international intern candidates? Yes.（只针对实习生，全职未说明）",
+  "src": "https://www.bamfunds.com/careers/internships",
+  "asks": false
+ },
+ {
+  "id": "mlp",
+  "name": "Millennium",
+  "mode": "auto",
+  "careers": "https://career.mlp.com/careers",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false
+ },
+ {
+  "id": "twosigma",
+  "name": "Two Sigma",
+  "mode": "third",
+  "careers": "https://careers.twosigma.com/careers/OpenRoles",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": true
+ },
+ {
+  "id": "janestreet",
+  "name": "Jane Street",
+  "mode": "auto",
+  "careers": "https://www.janestreet.com/join-jane-street/open-roles/",
+  "policy": "varies",
+  "quote": "This changes from office to office, and depending on the role.",
+  "src": "https://www.janestreet.com/join-jane-street/interviewing/",
+  "asks": false
+ },
+ {
+  "id": "hrt",
+  "name": "Hudson River Trading",
+  "mode": "auto",
+  "careers": "https://www.hudsonrivertrading.com/careers/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": true
+ },
+ {
+  "id": "deshaw",
+  "name": "D. E. Shaw",
+  "mode": "auto",
+  "careers": "https://www.deshaw.com/careers",
+  "policy": "yes",
+  "quote": "Yes, if we hire someone requiring work authorization, we will work with that person to apply for such authorization.",
+  "src": "https://www.deshaw.com/careers/faq",
+  "asks": false
+ },
+ {
+  "id": "optiver",
+  "name": "Optiver",
+  "mode": "auto",
+  "careers": "https://www.optiver.com/join-us/jobs/",
+  "policy": "varies",
+  "quote": "各岗位公告分别注明：有的支持美国移民担保，有的不担保",
+  "src": "https://www.optiver.com/join-us/jobs/",
+  "asks": false
+ },
+ {
+  "id": "imc",
+  "name": "IMC Trading",
+  "mode": "auto",
+  "careers": "https://www.imc.com/us/careers",
+  "policy": "varies",
+  "quote": "部分岗位公告注明 immigration sponsorship is not offered for this specific opening，其余未说明",
+  "src": "https://www.imc.com/us/careers",
+  "asks": false
+ },
+ {
+  "id": "aqr",
+  "name": "AQR",
+  "mode": "auto",
+  "careers": "https://careers.aqr.com/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": true
+ },
+ {
+  "id": "anthropic",
+  "name": "Anthropic",
+  "mode": "auto",
+  "careers": "https://www.anthropic.com/careers/jobs",
+  "policy": "yes",
+  "quote": "We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate.（Fellows 项目不提供）",
+  "src": "https://www.anthropic.com/careers/jobs",
+  "asks": false
+ },
+ {
+  "id": "blk",
+  "name": "BlackRock",
+  "mode": "auto",
+  "careers": "https://careers.blackrock.com/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false
+ },
+ {
+  "id": "bridgewater",
+  "name": "Bridgewater",
+  "mode": "auto",
+  "careers": "https://www.bridgewater.com/working-at-bridgewater/job-openings",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": true
+ },
+ {
+  "id": "drw",
+  "name": "DRW",
+  "mode": "auto",
+  "careers": "https://www.drw.com/work-at-drw/listings",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false
+ },
+ {
+  "id": "gs",
+  "name": "Goldman Sachs",
+  "mode": "auto",
+  "careers": "https://higher.gs.com/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false,
+  "bank": true
+ },
+ {
+  "id": "ms",
+  "name": "Morgan Stanley",
+  "mode": "auto",
+  "careers": "https://morganstanley.eightfold.ai/careers",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false,
+  "bank": true
+ },
+ {
+  "id": "jpm",
+  "name": "J.P. Morgan",
+  "mode": "auto",
+  "careers": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false,
+  "bank": true
+ },
+ {
+  "id": "bofa",
+  "name": "Bank of America",
+  "mode": "auto",
+  "careers": "https://careers.bankofamerica.com/",
+  "policy": "varies",
+  "quote": "Please refer to the job description, as sponsorship availability may vary by role.",
+  "src": "https://careers.bankofamerica.com/en-us/students/application-process",
+  "asks": false,
+  "bank": true
+ },
+ {
+  "id": "citi",
+  "name": "Citi",
+  "mode": "auto",
+  "careers": "https://jobs.citi.com/",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false,
+  "bank": true
+ },
+ {
+  "id": "barclays",
+  "name": "Barclays",
+  "mode": "auto",
+  "careers": "https://search.jobs.barclays/",
+  "policy": "full",
+  "quote": "If you are joining Barclays in a full-time position and you need a work permit, we apply on your behalf.",
+  "src": "https://search.jobs.barclays/faqs",
+  "asks": false,
+  "bank": true
+ },
+ {
+  "id": "db",
+  "name": "Deutsche Bank",
+  "mode": "auto",
+  "careers": "https://careers.db.com/",
+  "policy": "varies",
+  "quote": "Deutsche Bank works in partnership with our immigration providers to sponsor candidates who are eligible for work visas in most countries.",
+  "src": "https://careers.db.com/students-graduates/your-application/faq/",
+  "asks": false,
+  "bank": true
+ },
+ {
+  "id": "ubs",
+  "name": "UBS",
+  "mode": "auto",
+  "careers": "https://www.ubs.com/global/en/careers.html",
+  "policy": "unknown",
+  "quote": "",
+  "src": "",
+  "asks": false,
+  "bank": true
+ }
+]

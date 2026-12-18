@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>职位追踪</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f6efec);--mut:light-dark(#5d5a58,#b5a9a4);--line:light-dark(#dcd8d5,#3a2f2b);--soft:light-dark(#f5f2f0,#1f1714);--hot:light-dark(#d93406,#ff6a41);--slab:#ff4a1c;--yes:light-dark(#0b6b3a,#6fd39b);--no:light-dark(#111,#f6efec)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1,h2,.n{font-family:"Sofia Sans Condensed","PingFang SC",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,50px)}h2{font-size:32px}
+.in{max-width:1240px;margin:auto;padding:0 20px}
+header{background:var(--slab);color:#120d0b;padding:26px 0 22px}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 40px;align-items:end}
+header p{margin:8px 0 0;font-weight:500}
+.nums{display:flex;gap:30px}.nums div{font-size:14px;font-weight:600}.n{display:block;font-size:44px}
+.flow{background:#120d0b;color:#f6efec;padding:12px 0;font-size:15px}.flow a{color:#ff9a7c}
+main{display:grid;grid-template-columns:270px minmax(0,1fr);gap:36px;padding-top:26px!important;padding-bottom:50px!important}
+button,select,input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:4px;min-height:44px;padding:0 12px}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+#cos{display:flex;flex-direction:column}
+#cos button{display:grid;grid-template-columns:minmax(0,1fr) auto;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;padding:7px 8px;gap:0 8px;line-height:1.35}
+#cos button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#cos button[aria-pressed=true] small{color:inherit}
+#cos small{grid-column:1/-1;color:var(--mut);font-size:13px}#cos b{font-weight:600}
+#copick{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}.bar input{flex:1 1 220px}
+.chk{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}.chk label{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}.chk input{min-height:0;width:18px;height:18px;accent-color:var(--slab);padding:0}
+#count{margin:12px 0 0;color:var(--mut);font-size:15px}
+.job{border-top:1px solid var(--line);padding:16px 0;display:grid;gap:4px}
+.job h3{margin:0;font-size:18px;line-height:1.35;font-weight:600}.job h3 a{color:inherit;text-decoration-color:var(--line);text-underline-offset:4px}.job h3 a:hover{color:var(--hot)}
+.meta{color:var(--mut);font-size:14.5px;margin:3px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px 14px;margin:7px 0 0;font-size:14.5px;font-weight:600}
+.yes,.policy,.stem{color:var(--yes)}.no{background:var(--ink);color:var(--bg);padding:0 8px;border-radius:3px}.varies,.unknown{color:var(--mut)}
+.new{color:var(--hot)}.hi{background:var(--slab);color:#120d0b;padding:0 8px;border-radius:3px}
+.job select{font-size:16px;padding:0 8px;margin-left:8px}.exp{color:var(--ink);font-weight:600}
+details{font-size:15px;grid-column:1/-1}summary{cursor:pointer;color:var(--mut);padding:6px 0;width:fit-content}
+details ul{margin:4px 0;padding-left:20px}details p{margin:6px 0;max-width:75ch;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+.tabs{display:flex;gap:28px;border-bottom:1px solid var(--line);padding-top:8px}.tabs button{border:0;border-radius:0;background:none;padding:0 0 2px;min-height:52px;font-size:19px;font-weight:600;color:var(--mut);border-bottom:4px solid transparent}.tabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--slab)}
+.tabs span,.sides span{font-weight:500;font-variant-numeric:tabular-nums}
+.sides{display:flex;margin-top:14px}.sides button{padding:0 22px;font-weight:600;border-radius:0}.sides button:first-child{border-radius:4px 0 0 4px}.sides button:last-child{border-radius:0 4px 4px 0;margin-left:-1px}.sides button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#newlist h3.grp{font-size:22px;font-weight:700;margin:26px 0 10px}#newlist h3.grp:first-child{margin-top:16px}
+#newsec{min-height:50vh;padding-top:30px;padding-bottom:14px}.sub{margin:6px 0 12px;color:var(--mut)}#newlist .job:last-child{border-bottom:1px solid var(--line)}
+.io{display:flex;gap:10px}
+#more{width:100%;margin-top:14px}
+.band{background:var(--soft);padding:36px 0}
+table{border-collapse:collapse;width:100%;margin-top:18px;font-size:15px}th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}th{font-weight:600}td:first-child{font-weight:600}
+.band p{max-width:72ch}a{color:var(--hot)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}.two ul{padding-left:20px}.two li{margin:5px 0}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);gap:14px}#cos{display:none}#copick{display:block}.two{grid-template-columns:minmax(0,1fr)}header .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.in{padding:0 16px}.nums{gap:20px}.bar select{flex:1 1 140px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:block;border:0;padding:3px 0}.stack tr{border-bottom:1px solid var(--line)}}
+</style></head><body>
+<header><div class="in"><div><h1>对冲基金和投行美国初级职位</h1><p id="upd">正在读取职位…</p></div>
+<div class="nums"><div><span class="n" id="n1">–</span>高匹配未投</div><div><span class="n" id="n2">–</span><span id="n2l">近 7 天新开放</span></div><div><span class="n" id="n3">–</span>可投岗位</div></div></div></header>
+<div class="flow"><div class="in" id="flow"></div></div>
+<nav class="tabs in" id="pages" aria-label="页面"><button data-p="new" aria-pressed="true">新增岗位 <span id="tnew"></span></button><button data-p="all" aria-pressed="false">总表 <span id="tall"></span></button></nav>
+<section class="in" id="newsec"><h2 id="newh">新开放的岗位</h2><p class="sub" id="newp"></p><div id="newlist"></div></section>
+<div id="allpage" hidden><div class="in" style="padding-top:26px"><h2>全部开放岗位</h2><div class="sides" id="sides" role="group" aria-label="公司类型"><button data-s="buy" aria-pressed="true">Buy side <span id="tbuy"></span></button><button data-s="bank" aria-pressed="false">Banks <span id="tbank"></span></button></div></div>
+<main class="in">
+<nav id="cos" aria-label="按公司筛选"></nav>
+<section>
+<div class="bar"><input id="q" type="search" placeholder="搜索职位、地点、部门" aria-label="搜索"><select id="copick" aria-label="公司"></select>
+<select id="sp" aria-label="Sponsor"><option value="">Sponsor：全部</option><option value="pos">有 sponsor 依据</option><option value="varies">视岗位而定</option><option value="unknown">未说明</option><option value="no">明确不提供</option></select>
+<select id="cat" aria-label="方向"><option value="">方向：全部</option></select>
+<select id="type" aria-label="类型"><option value="">全职和实习</option><option value="full">只看全职</option><option value="intern">只看实习 / 项目</option></select>
+<select id="area" aria-label="地点"><option value="">地点：全美国</option><option value="new york">纽约</option><option value="connecticut|\bct\b|greenwich|stamford">康涅狄格</option><option value="chicago|illinois">芝加哥</option><option value="florida|miami|\bfl\b">佛罗里达</option><option value="texas|houston|austin|dallas|\btx\b">德州</option><option value="california|san francisco|los angeles|\bca\b">加州</option><option value="other">其他 / 远程 / 未写明</option></select>
+<select id="sort" aria-label="排序"><option value="">排序：推荐</option><option value="date">排序：最新发布</option><option value="co">排序：公司</option></select>
+<select id="st" aria-label="申请进度"><option value="">进度：全部</option><option value="none">未处理</option><option>想投</option><option>已投</option><option>面试中</option><option>已拒</option><option>不感兴趣</option></select></div>
+<div class="chk"><label><input type="checkbox" id="hideno">隐藏明确不提供 sponsor 的</label><label><input type="checkbox" id="week">只看近 7 天</label><label><input type="checkbox" id="low">包括低匹配</label><label><input type="checkbox" id="sen">包括资深 / PhD</label><label><input type="checkbox" id="closed">看已下架</label><label><input type="checkbox" id="done">看已投递的</label></div>
+<p id="count" aria-live="polite"></p><div id="list"></div><button id="more" hidden>显示更多</button>
+</section></main>
+<div class="in" style="padding-top:36px;padding-bottom:50px"><div class="two"><section><h2>投递记录</h2><p id="apmsg">正在读取…</p><p>记录只存在这个浏览器里，别人看不到。换设备或清除浏览器数据前，请先导出备份。</p><p class="io"><button id="imp">导入记录</button><button id="exp">导出备份</button><input type="file" id="impf" accept=".json,application/json" hidden></p><p id="iomsg" role="status"></p><details><summary>查看全部记录</summary><ul id="ap"></ul></details></section>
+<section><h2>筛选规则</h2><ul><li>Citadel、Citadel Securities 和 Two Sigma 的官网有人机验证，数据来自 Built In、The Wall Street Quants、HFT Jobs 和 Simplify，互相核对后标注可信度。</li><li>投行只收录和市场、融资、风险、研究、投行业务相关的岗位。零售、财富顾问、科技和后台行政岗不收录。Assistant Vice President 按初级处理，实际以经验年限为准。</li><li>UBS 官网每次只显示最新 50 条。Goldman Sachs 校招和 Morgan Stanley 校招可能不全。</li><li>只收录美国岗位，包括同时在美国和海外招聘的岗位。</li><li>优先 Treasury / 融资、数据 / 分析、交易运营 / 风险方向，其次是投资、产品战略和 BD。</li><li>初级职称、要求 2 年及以下经验、用到 Python/SQL 或提到 Economics 的岗位会加分。</li><li>要求 4 年及以上经验或面向 PhD 的会减分。要求 5 年及以上的归为资深，默认不显示。</li><li>纯软件开发、法务、合规、招聘和 IT 岗位不收录。</li><li>投过的岗位，以及标为已投、面试中、已拒或不感兴趣的岗位，默认不再显示。</li><li>点岗位名称会打开投递页面。在“详情和标记进度”里选“已投”，岗位就不再显示。</li><li>经验要求取自公告原文。公告没写年限的，标出在读或应届、毕业时间，或“公告未写年限”。</li><li>匹配度由规则计算，投递前请看原公告。</li></ul></section></div></div>
+</div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),safe=u=>/^https:\/\//.test(u)?esc(u):'#';
+const SP={yes:'提供 sponsor（公告写明）',policy:'岗位未写明，公司称支持 sponsor',varies:'岗位未写明，公司称视岗位而定',unknown:'Sponsor 未说明',no:'不提供 sponsor（公告写明）',stem:'仅为 STEM 学位提供 sponsor（公告写明）'},ST=['想投','已投','面试中','已拒','不感兴趣'],XV={multi:['yes','多个来源显示开放'],single:['new','仅一个来源，待核实'],conflict:['new','来源说法不一，待核实'],closed:['','第三方显示已下架']},MA={high:'高匹配',mid:'中匹配',low:'低匹配'};
+/* Runs without Claude: your own records live only in this browser (localStorage), never in the repository. */
+const LS='job-tracker-v1',mem={rows:[],apps:{}};try{Object.assign(mem,JSON.parse(localStorage.getItem(LS)||'{}'))}catch(e){}
+const subs=[],persist=()=>localStorage.setItem(LS,JSON.stringify(mem)),docs=n=>n==='apps'?Object.entries(mem.apps).map(([id,d])=>({id,data:()=>d})):[{id:'list',data:()=>({rows:mem.rows})}],emit=()=>subs.forEach(([n,f])=>f({docs:docs(n)}));
+const localDb={collection:n=>({onSnapshot:f=>{subs.push([n,f]);setTimeout(()=>f({docs:docs(n)}),0)}}),doc:p=>({set:async d=>{mem.apps[p.slice(5)]=d;persist()}})};
+let J=[],M={companies:[]},C={},db=null,app={},applied=[],co='',lim=40,page='new',side='buy';const sideOf=j=>C[j.co].bank?'bank':'buy';
+const STOP=new Set('us usa the of for and a in amp united states 2026 2027 summer'.split(' ')),canon=s=>[...new Set(s.toLowerCase().replace(/operations/g,'operation').replace(/internship/g,'intern').match(/[a-z0-9]+/g)||[])].filter(w=>!STOP.has(w)).sort().join(' ');
+const hits=(j,f)=>applied.filter(a=>a.co===j.co&&(a[f]||[]).some(t=>canon(t)===canon(j.title))),prev=j=>j._p??(j._p=(()=>{const h=hits(j,'m');if(!h.length)return hits(j,'maybe').length?'maybe':'';return j.first>M.started&&j.posted>h.map(a=>a.date).sort().pop()?'newer':'yes'})());
+const status=j=>app[j.key]?.status||(prev(j)==='yes'?'已投':''),done=j=>!['','想投'].includes(status(j));
+const days=d=>d?(new Date(M.day+'T12:00')-new Date(d+'T12:00'))/864e5:999,fresh=j=>j.first>M.started?days(j.first)<=7||(!!j.reopened&&days(j.reopened)<=7):days(j.posted)<=7||(!!j.reopened&&days(j.reopened)<=7);
+const isNew=j=>j.first===M.day&&j.first>M.started,pos=j=>['yes','policy','stem'].includes(j.sp),base=j=>j.open&&!j.senior&&!j.phd&&j.match!=='low'&&!done(j);
+const AR=['new york','connecticut|\\bct\\b|greenwich|stamford','chicago|illinois','florida|miami|\\bfl\\b','texas|houston|austin|dallas|\\btx\\b','california|san francisco|los angeles|\\bca\\b'].map(x=>new RegExp(x,'i')),inArea=(j,a)=>!a||(a==='other'?!AR.some(r=>r.test(j.loc)):new RegExp(a,'i').test(j.loc));
+function pick(skipCo){const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),sp=$('sp').value,st=$('st').value,cat=$('cat').value,ty=$('type').value;
+ return J.filter(j=>sideOf(j)===side&&(skipCo||!co||j.co===co)&&($('closed').checked?!j.open:j.open)&&($('sen').checked||!(j.senior||j.phd))&&($('low').checked||j.match!=='low')&&(!$('week').checked||fresh(j))&&(!$('hideno').checked||j.sp!=='no')
+ &&(st||$('done').checked||!done(j))
+ &&(!sp||(sp==='pos'?pos(j):j.sp===sp))&&(!cat||j.cat===cat)&&(!ty||j.type===ty)&&inArea(j,$('area').value)&&(!st||(st==='none'?!status(j):status(j)===st))&&q.every(w=>[j.title,j.loc,j.dept,j.cat,C[j.co].name].join(' ').toLowerCase().includes(w)))}
+const rank={high:0,mid:1,low:2};
+function row(j,pre){const s=status(j),p=prev(j);return `<article class="job"><div><h3><a href="${safe(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+<p class="meta">${esc(C[j.co].name)} · ${esc(j.place)} · <span class="exp">${esc(j.exp)}</span>${j.pay?' · '+esc(j.pay):''}</p>
+<div class="tags">${j.match==='high'?'<span class="hi">高匹配</span>':''}<span class="${j.sp}">${SP[j.sp]}</span>${isNew(j)?'<span class="new">今天新增</span>':j.first>M.started&&fresh(j)?`<span class="new">${esc(j.first.slice(5))} 新增</span>`:''}${j.twins?.length?`<span>共 ${j.twins.length+1} 个同名岗位</span>`:''}${j.reopened?`<span class="new">重新开放 ${esc(j.reopened)}</span>`:''}${j.xv&&j.open?`<span class="${XV[j.xv][0]}">${XV[j.xv][1]}</span>`:''}${j.open?'':`<span>已下架 ${esc(j.closed)}</span>`}${p==='maybe'?'<span>可能投过（你的记录是简称）</span>':p==='newer'?'<span class="new">同名岗位投过，这是之后新发布的</span>':p==='yes'?'<span>已投过</span>':''}</div></div>
+<details><summary>${j.posted?(j.xs?'第三方最早收录 ':'发布 ')+esc(j.posted):'发布日期未公开'} · 详情和标记进度</summary><p><label>申请进度<select data-k="${esc(j.key)}" id="${pre}-${esc(j.key)}"${db?'':' disabled'}><option value="">未处理</option>${ST.map(x=>`<option${x===s?' selected':''}>${x}</option>`).join('')}</select></label></p>${j.place!==j.loc?`<p><b>全部地点：</b>${esc(j.loc)}</p>`:''}${j.twins?.length?`<p><b>其他同名岗位：</b>${j.twins.map((t,i)=>`<a href="${safe(t.url)}" target="_blank" rel="noopener">岗位 ${i+2}（${esc(t.posted||t.first)}，${esc(t.exp)}）</a>`).join('、')}</p>`:''}${j.dept?`<p><b>部门：</b>${esc(j.dept)}</p>`:''}${j.duties.length?`<ul>${j.duties.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>`:'<p>列表中没有职位正文，请打开官网查看。</p>'}
+<p><b>${MA[j.match]}：</b>${esc(j.why.join('；'))}</p><p><b>Sponsor：</b>${j.spq?`${j.sps==='job'?'岗位公告原文':'公司说法，不是针对这个岗位'}：“${esc(j.spq)}”`:'公告和公司官网都没有找到说明'+(C[j.co].asks?'，申请表会询问是否需要 sponsor':'')+'。'}</p>${j.xs?`<p><b>交叉核对：</b>${j.xs.map(x=>`<a href="${safe(x.link)}" target="_blank" rel="noopener">${esc(x.src)}</a> ${x.state==='open'?'显示开放':'显示已下架 '+esc(x.date)}`).join('；')}。公司官网未直接核实，以官网为准。</p>`:''}${j.note?`<p>${esc(j.note)}</p>`:''}${j.first>M.started?`<p>首次发现 ${esc(j.first)}</p>`:''}</details></article>`}
+function draw(){const so=$('sort').value,dt=(a,b)=>(b.posted||'').localeCompare(a.posted||''),rk=(a,b)=>rank[a.match]-rank[b.match],L=pick().sort((a,b)=>so==='date'?dt(a,b)||rk(a,b):so==='co'?C[a.co].name.localeCompare(C[b.co].name)||rk(a,b)||dt(a,b):isNew(b)-isNew(a)||rk(a,b)||dt(a,b));
+ $('count').textContent=`${L.length} 个职位${co?'，'+C[co].name:''}。${{date:'按发布日期从新到旧，没有公开日期的排在最后',co:'按公司名称，同一公司内高匹配在前'}[so]||'今天新增在前，然后按匹配度，同一档内按发布日期从新到旧'}`;$('list').innerHTML=L.slice(0,lim).map(j=>row(j,'s')).join('')||'<p>没有符合条件的职位，试试放宽筛选。</p>';$('more').hidden=L.length<=lim;
+ const dn={};J.forEach(j=>{if(j.open&&done(j))dn[j.co]=(dn[j.co]||0)+1});const n={};pick(true).forEach(j=>n[j.co]=(n[j.co]||0)+1);const tot=Object.values(n).reduce((a,b)=>a+b,0);
+ $('cos').innerHTML=`<button data-c="" aria-pressed="${!co}"><b>${side==='bank'?'全部 Banks':'全部 Buy side'}</b><span>${tot}</span></button>`+M.companies.filter(c=>!!c.bank===(side==='bank')).map(c=>`<button data-c="${c.id}" aria-pressed="${co===c.id}"><b>${esc(c.name)}</b><span>${n[c.id]||0}</span>${dn[c.id]?`<small>另有 ${dn[c.id]} 个已投，已隐藏</small>`:''}</button>`).join('');
+ $('copick').innerHTML='<option value="">公司：全部</option>'+M.companies.filter(c=>!!c.bank===(side==='bank')).map(c=>`<option value="${c.id}"${co===c.id?' selected':''}>${esc(c.name)}（${n[c.id]||0}）</option>`).join('')}
+function drawNew(){const L=J.filter(j=>base(j)&&fresh(j)).sort((a,b)=>isNew(b)-isNew(a)||(b.first>M.started?b.first:b.posted).localeCompare(a.first>M.started?a.first:a.posted)||rank[a.match]-rank[b.match]),t=L.filter(isNew).length;
+ $('newh').textContent=t?`今天新开放 ${t} 个岗位`:'近 7 天新开放的岗位';$('newp').textContent=t?'今天新增的在最前，下面是最近 7 天的其他新岗位。已投过的不显示。':'最近一次更新没有发现新增岗位。已投过的不显示。';$('tnew').textContent=L.length;$('newlist').innerHTML=[['buy','Buy side'],['bank','Banks']].map(([s,n])=>{const g=L.filter(j=>sideOf(j)===s);return g.length?`<h3 class="grp">${n} ${g.length}</h3>`+g.map(j=>row(j,'n')).join(''):''}).join('')||'<p>最近 7 天没有新岗位。</p>'}
+function top(){J.forEach(j=>delete j._p);drawNew();const B=J.filter(base);$('n1').textContent=B.filter(j=>j.match==='high').length;const nw=J.filter(j=>base(j)&&isNew(j)).length;
+ $('n2').textContent=M.day>M.started?nw:B.filter(fresh).length;$('n2l').textContent=M.day>M.started?'今天新增':'近 7 天新开放';$('n3').textContent=$('tall').textContent=B.length;$('tbank').textContent=B.filter(j=>sideOf(j)==='bank').length;$('tbuy').textContent=B.filter(j=>sideOf(j)==='buy').length;
+ const bad=M.companies.filter(c=>c.error).map(c=>c.name);$('upd').textContent=`每天上午 10 点左右更新，上次更新 ${M.updated.slice(0,16).replace('T',' ')}${bad.length?'。今天读取失败，沿用旧数据：'+bad.join('、'):''}${M.companies.some(c=>c.partial)?'。以下来源今天没有读全：'+M.companies.filter(c=>c.partial).map(c=>c.name+'（'+c.partial.join('、')+'）').join('、'):''}`;
+ const f=J.filter(j=>j.open&&j.cat==='Fund Flow');$('flow').innerHTML=f.length?'Fund Flow 岗位已开放：'+f.map(j=>`<a href="${safe(j.url)}" target="_blank" rel="noopener">${esc(C[j.co].name+' '+j.title)}</a>`).join('、'):'重点关注：Point72 Fund Flow Analyst 及近义岗位，目前没有开放。';
+}
+function drawApplied(){$('apmsg').textContent=db?applied.length?`共 ${applied.length} 条。追踪范围内对得上的岗位已从列表隐藏。`:'还没有导入投递记录。导入后，投过的岗位会自动隐藏。':'登录 claude.ai 打开本页才能读取投递记录和保存进度。';
+ $('ap').innerHTML=[...applied].sort((a,b)=>b.date.localeCompare(a.date)).map(a=>`<li>${esc(a.date+' '+(C[a.co]?.name||a.name)+'：'+a.title)}</li>`).join('')}
+const go=()=>{$('newsec').hidden=page!=='new';$('allpage').hidden=page!=='all';document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===page));document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===side))};
+const F=['q','sp','cat','type','area','sort','st','hideno','week','low','sen','closed','done'],val=e=>e.type==='checkbox'?e.checked:e.value;
+const hot=self.claude?.hot,snap=()=>({co,page,side,f:F.map(i=>val($(i)))});
+async function start(d){d=d||{};
+ try{const [m,j]=await Promise.all(['meta.json','jobs.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw r.status;return r.json()})));M=m;const tw={};J=j.filter(x=>{if(!x.open)return true;const k=x.co+'|'+x.title+'|'+x.place,t=tw[k];if(!t){tw[k]=x;x.twins=[];return true}t.twins.push(x);return false})}catch(e){$('upd').textContent='职位数据没有读取成功，请刷新页面。';return}
+ M.companies.forEach(c=>C[c.id]=c);$('cat').innerHTML+=[...new Set(J.map(j=>j.cat))].sort().map(c=>`<option>${esc(c)}</option>`).join('');
+ if(d.f){co=d.co||'';F.forEach((i,k)=>{const e=$(i);e.type==='checkbox'?e.checked=d.f[k]:e.value=d.f[k]})}
+ page=d.page||'new';side=d.side||'buy';go();$('pages').addEventListener('click',e=>{const b=e.target.closest('button');if(b){page=b.dataset.p;go()}});$('sides').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.s!==side){side=b.dataset.s;co='';lim=40;go();draw()}});
+ let shown=false;const show=()=>{shown=true;top();draw()};$('count').textContent='正在核对投递记录…';const wait=setTimeout(show,9000);
+ F.forEach(i=>$(i).addEventListener('input',()=>{lim=40;draw()}));
+ $('cos').addEventListener('click',e=>{const b=e.target.closest('button');if(b){co=b.dataset.c;lim=40;draw()}});$('copick').addEventListener('change',e=>{co=e.target.value;lim=40;draw()});
+ $('more').addEventListener('click',()=>{lim+=40;draw()});
+ document.body.addEventListener('change',async e=>{const k=e.target.dataset.k;if(!k||!db)return;const old=app[k],v=e.target.value;app[k]={status:v};top();draw();try{await db.doc('apps/'+k).set({status:v,at:new Date().toISOString()})}catch(x){app[k]=old;top();draw();$('count').textContent='进度没有保存成功，请再试一次。'}});
+ $('imp').addEventListener('click',()=>$('impf').click());$('impf').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.rows)||!d.rows.every(r=>r&&typeof r.title==='string'&&typeof r.date==='string'))throw 0;mem.rows=d.rows;if(d.apps&&typeof d.apps==='object')mem.apps={...mem.apps,...d.apps};persist();emit();$('iomsg').textContent=`已导入 ${d.rows.length} 条记录。`}catch(x){$('iomsg').textContent='没有导入成功。请选择之前导出的备份，或 my-applied.json。'}});
+ $('exp').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(mem)],{type:'application/json'}));a.download='my-applied.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);$('iomsg').textContent='备份已导出。'});
+ addEventListener('claude:export',e=>e.detail.setRows('#list',pick().map(j=>({公司:C[j.co].name,职位:j.title,地点:j.loc,经验:j.exp,薪资:j.pay,Sponsor:SP[j.sp],依据:j.spq,匹配度:MA[j.match],发布日期:j.posted,进度:status(j),链接:j.url}))));
+ db=localDb;
+ drawApplied();if(!db){clearTimeout(wait);show();return}
+ db.collection('apps').onSnapshot(s=>{app={};s.docs.forEach(x=>app[x.id]=x.data());if(shown&&document.activeElement?.dataset?.k===undefined){top();draw()}},()=>{});
+ db.collection('applied').onSnapshot(s=>{applied=(s.docs.find(x=>x.id==='list')?.data().rows||[]).map(a=>({...a}));clearTimeout(wait);drawApplied();show()},()=>{clearTimeout(wait);show();$('apmsg').textContent='投递记录没有读取成功，已投过的岗位可能会显示出来。'});
+}
+hot?.snapshot?.(snap);hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
