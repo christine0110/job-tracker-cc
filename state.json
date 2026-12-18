@@ -4822,9 +4822,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-18"
   },
   "mlp-755959895377": {
    "key": "mlp-755959895377",
@@ -11604,8 +11605,8 @@
    "co": "anthropic",
    "title": "Policy Development, Technical AI Governance",
    "dept": "Public Policy",
-   "loc": "New York, NY; San Francisco, CA",
-   "place": "New York, NY / San Francisco, CA",
+   "loc": "New York, NY; San Francisco, CA; Washington, DC",
+   "place": "New York, NY 等 3 地",
    "posted": "2026-12-16",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
    "cat": "AI / 机器学习",
@@ -11613,9 +11614,9 @@
    "exp": "公告未写年限",
    "pay": "$265,000—$295,000",
    "duties": [
-    "Help develop technical safety best practices and standards for frontier development, working closely with policy, research, and safeguards teams",
-    "Support cross-lab discussions and initiatives and serve as the Anthropic representative in key standards initiatives and groups",
-    "Review and give substantive input on federal, state, and global frontier AI safety bills, including on risk reporting, independent evaluation, and incident reporting, helping shape AI safety legislation development"
+    "Help develop our positions on frontier AI safety policy, working closely with policy, research, and safeguards teams",
+    "Develop novel policy proposals on pacing the frontier, the acceleration of AI R&D, and risks like loss of control, and partner with research and technical teams on how to implement them",
+    "Work with our research, safety, and Responsible Scaling Policy (RSP) teams to translate our own safety practices into novel policy frameworks"
    ],
    "match": "low",
    "why": [
@@ -13551,7 +13552,7 @@
    "open": true,
    "reopened": "",
    "verified": true,
-   "xv": "multi",
+   "xv": "conflict",
    "xs": [
     {
      "src": "Wall Street Quants",
@@ -13565,13 +13566,6 @@
      "link": "https://github.com/SimplifyJobs",
      "state": "removed",
      "date": "2026-07-01",
-     "seen": "2026-12-18"
-    },
-    {
-     "src": "Built In",
-     "link": "https://builtin.com/job/quantitative-researcher-phd-graduate-europe/6554866",
-     "state": "open",
-     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -13738,16 +13732,18 @@
    "co": "citadel",
    "title": "Quantitative Research Analyst – Intern",
    "dept": "",
-   "loc": "New York, NY; Greenwich, CT; Miami, FL",
+   "loc": "New York, NY; Miami, FL; Greenwich, CT",
    "place": "New York, NY 等 3 地",
    "posted": "2026-07-01",
    "url": "https://www.citadel.com/careers/details/quantitative-research-analyst-intern-us",
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "",
+   "pay": "$4,500 - $5,800 / 周",
    "duties": [
-    "You will be able to indicate your timing preference in the application."
+    "Conceptualize valuation strategies, develop, and continuously improve upon mathematical models and help translate algorithms into code",
+    "Back test and implement trading models and signals in a live trading environment",
+    "Use unconventional data sources to drive innovation"
    ],
    "match": "mid",
    "why": [
@@ -13785,9 +13781,9 @@
     },
     {
      "src": "Built In",
-     "link": "https://builtin.com/job/quantitative-research-analyst-intern-bs-ms-europe/6554855",
+     "link": "https://builtin.com/job/quantitative-research-analyst-intern-us/10064248",
      "state": "open",
-     "date": "",
+     "date": "2026-11-10",
      "seen": "2026-12-18"
     }
    ]
@@ -13797,16 +13793,18 @@
    "co": "citadel",
    "title": "Quantitative Researcher – PhD Intern",
    "dept": "",
-   "loc": "New York, NY; Greenwich, CT; Houston, TX; Miami, FL",
+   "loc": "New York, NY; Miami, FL; Houston, TX; Greenwich, CT",
    "place": "New York, NY 等 4 地",
    "posted": "2026-07-19",
    "url": "https://www.citadel.com/careers/details/quantitative-researcher-phd-intern-us",
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "",
+   "pay": "$4,300 - $5,800 / 周",
    "duties": [
-    "You will be able to indicate your timing preference in the application."
+    "Conceptualize valuation strategies, develop and continuously improve upon mathematical models, and help translate algorithms into code",
+    "Back test and implement trading models and signals in a live trading environment",
+    "Use unconventional data sources to drive innovation"
    ],
    "match": "low",
    "why": [
@@ -13847,7 +13845,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-phd-intern-us/6217693",
      "state": "open",
-     "date": "",
+     "date": "2026-11-10",
      "seen": "2026-12-18"
     }
    ]
@@ -13857,16 +13855,18 @@
    "co": "citadel",
    "title": "Quantitative Trader: Equity Quantitative Research – Intern",
    "dept": "",
-   "loc": "New York, NY; Greenwich, CT; Miami, FL",
+   "loc": "New York, NY; Miami, FL; Greenwich, CT",
    "place": "New York, NY 等 3 地",
    "posted": "2026-07-07",
    "url": "https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us",
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "",
+   "pay": "$234,000 - $301,600",
    "duties": [
-    "Equity Quantitative Research (EQR) seeks to capitalize on market inefficiencies identified through a combination of structural analysis, leading-edge quantitative research and technology."
+    "Partner with quantitative researchers and engineers to turn research into production trading strategies.",
+    "Conduct research to find where the portfolio is leaving money on the table and to generate additional returns from existing strategies.",
+    "Manage portfolio-level risk and exposures in real time, adapting allocation as market conditions change to protect and grow PnL."
    ],
    "match": "mid",
    "why": [
@@ -13905,7 +13905,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-trader-equity-quantitative-research-intern-us/10079706",
      "state": "open",
-     "date": "",
+     "date": "2026-10-15",
      "seen": "2026-12-18"
     }
    ]
@@ -14181,16 +14181,18 @@
    "co": "citadel",
    "title": "Quantitative Research Engineer – PhD Intern",
    "dept": "",
-   "loc": "New York, NY; Greenwich, CT; Houston, TX; Miami, FL",
+   "loc": "New York, NY; Miami, FL; Houston, TX; Greenwich, CT",
    "place": "New York, NY 等 4 地",
    "posted": "2026-07-01",
    "url": "https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-us",
    "cat": "AI / 机器学习",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "",
+   "pay": "$4,800 - $5,300 / 周",
    "duties": [
-    "We seek candidates with a proven track record of excellence in their field and a strong desire to apply their advanced software engineering skills to systematic investing."
+    "Design, develop, test, and deploy elegant software solutions for automated trading systems",
+    "Partner with the Quantitative Research team to define priorities and deliver custom software solutions",
+    "PhD degree in computer science, mathematics, statistics, physics, or another highly quantitative field"
    ],
    "match": "low",
    "why": [
@@ -14229,9 +14231,9 @@
     },
     {
      "src": "Built In",
-     "link": "https://builtin.com/job/quantitative-research-engineer-phd-intern-europe/10213858",
+     "link": "https://builtin.com/job/quantitative-research-engineer-phd-intern-us/6533483",
      "state": "open",
-     "date": "",
+     "date": "2026-11-10",
      "seen": "2026-12-18"
     }
    ]
@@ -14565,7 +14567,11 @@
    "type": "full",
    "exp": "应届生",
    "pay": "$235,000 to $300,000",
-   "duties": [],
+   "duties": [
+    "Conceptualize valuation strategies, develop, and continuously improve upon mathematical models and help translate algorithms into code",
+    "Back test and implement trading models and signals in a live trading environment",
+    "Use unconventional data sources to drive innovation"
+   ],
    "match": "low",
    "why": [
     "量化 / 交易 方向",
@@ -14605,7 +14611,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-phd-graduate-us/6532907",
      "state": "open",
-     "date": "",
+     "date": "2026-08-18",
      "seen": "2026-12-18"
     }
    ]
@@ -14734,9 +14740,11 @@
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "博士后",
-   "pay": "",
+   "pay": "$234,000 - $301,600",
    "duties": [
-    "You will be able to indicate your timing preference in the application."
+    "Conceptualize valuation strategies, develop and continuously improve upon mathematical models, and help translate algorithms into code",
+    "Back test and implement trading models and signals in a live trading environment",
+    "Use unconventional data sources to drive innovation"
    ],
    "match": "mid",
    "why": [
@@ -14776,7 +14784,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-post-doctoral-intern-us/11197868",
      "state": "open",
-     "date": "",
+     "date": "2026-11-06",
      "seen": "2026-12-18"
     }
    ]
@@ -14793,8 +14801,12 @@
    "cat": "投资 / 组合",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "",
-   "duties": [],
+   "pay": "$3,800 - $4,300 / 周",
+   "duties": [
+    "Develop in-depth fundamental knowledge of a sector or industry, as well as broad base knowledge of financial markets",
+    "Identify pricing inefficiencies and collaborate with traders to monetize predictions",
+    "Identify new sources of data and transform unstructured data sets into signals"
+   ],
    "match": "high",
    "why": [
     "投资 / 组合 方向",
@@ -14833,7 +14845,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/trading-fundamental-analyst-intern-us/10768118",
      "state": "open",
-     "date": "",
+     "date": "2026-08-20",
      "seen": "2026-12-18"
     }
    ]
@@ -14850,9 +14862,11 @@
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "",
+   "pay": "$4,300 - $5,800 / 周",
    "duties": [
-    "You will be able to indicate your timing preference in the application."
+    "Conceptualize valuation strategies, develop and continuously improve upon mathematical models, and help translate algorithms into code",
+    "Back test and implement trading models and signals in a live trading environment",
+    "Use unconventional data sources to drive innovation"
    ],
    "match": "low",
    "why": [
@@ -14893,7 +14907,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-phd-intern-us/6218465",
      "state": "open",
-     "date": "",
+     "date": "2026-11-06",
      "seen": "2026-12-18"
     }
    ]
@@ -15024,7 +15038,9 @@
    "exp": "公告未写年限",
    "pay": "$125,000 to $225,000",
    "duties": [
-    "Role Overview: The candidate would be responsible for the day-to-day support functions of the trading desk including trade booking, trade reconciliation, and new desk functionality."
+    "Working with trading teams to process trade execution across the trade lifecycle",
+    "Working in a team environment that closely integrates trading, technology and operational excellence",
+    "Working with the sales and trading desk to manage risk breaks, assist with executions and middle office functions"
    ],
    "match": "mid",
    "why": [
@@ -15055,7 +15071,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/rates-trading-assistant/12272935",
      "state": "open",
-     "date": "",
+     "date": "2026-11-16",
      "seen": "2026-12-18"
     }
    ]
@@ -15865,7 +15881,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/structured-credit-analyst/12042060",
      "state": "open",
-     "date": "",
+     "date": "2026-11-03",
      "seen": "2026-12-18"
     }
    ]
@@ -16217,7 +16233,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-execution-modeling/12042094",
      "state": "open",
-     "date": "",
+     "date": "2026-12-03",
      "seen": "2026-12-18"
     }
    ]
@@ -16330,7 +16346,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-experienced-hire/12042049",
      "state": "open",
-     "date": "",
+     "date": "2026-11-03",
      "seen": "2026-12-18"
     }
    ]
@@ -16384,7 +16400,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-etfs-and-passive-flows/12042100",
      "state": "open",
-     "date": "",
+     "date": "2026-11-03",
      "seen": "2026-12-18"
     }
    ]
@@ -16425,7 +16441,7 @@
    "open": true,
    "reopened": "",
    "verified": true,
-   "xv": "conflict",
+   "xv": "multi",
    "xs": [
     {
      "src": "Wall Street Quants",
@@ -16445,7 +16461,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/ai-research-scientist-campus-full-time/12042091",
      "state": "open",
-     "date": "",
+     "date": "2026-11-03",
      "seen": "2026-12-18"
     }
    ]
@@ -16572,7 +16588,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/data-strategist/13362796",
      "state": "open",
-     "date": "",
+     "date": "2026-12-15",
      "seen": "2026-12-18"
     }
    ]
@@ -16631,7 +16647,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-ai-scientist/12435656",
      "state": "open",
-     "date": "",
+     "date": "2026-11-24",
      "seen": "2026-12-18"
     }
    ]
@@ -16756,19 +16772,24 @@
    "dept": "",
    "loc": "New York, NY",
    "place": "New York, NY",
-   "posted": "2026-11-17",
+   "posted": "2026-11-13",
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Compensation-Strategy-Partner/14310",
    "cat": "产品 / 战略 / 财务",
    "type": "full",
-   "exp": "暂时读不到公告，经验待确认",
-   "pay": "",
-   "duties": [],
+   "exp": "7 年经验",
+   "pay": "$165,000 and $250,000",
+   "duties": [
+    "In this role you will partner with internal stakeholders to align on the firm's pay and rewards framework with its overarching business goals, financial constraints, and talent retention needs",
+    "Providing compensation support to the HR and business leadership teams including, and not limited to, comp program design, administration, reporting, planning, firmwide budgeting and specific analyses.",
+    "Leading the year-end compensation process from start to end across multiple business areas."
+   ],
    "match": "low",
    "why": [
-    "产品 / 战略 / 财务 方向"
+    "产品 / 战略 / 财务 方向",
+    "经验要求 7 年起，偏高"
    ],
    "phd": false,
-   "senior": false,
+   "senior": true,
    "sp": "unknown",
    "spq": "",
    "sps": "",
@@ -16791,7 +16812,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/compensation-strategy-partner/12212239",
      "state": "open",
-     "date": "",
+     "date": "2026-11-13",
      "seen": "2026-12-18"
     }
    ]
@@ -16803,16 +16824,22 @@
    "dept": "",
    "loc": "New York, NY",
    "place": "New York, NY",
-   "posted": "2026-11-17",
+   "posted": "2026-11-03",
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Business-Analytics-Lead/14370",
    "cat": "数据 / 分析",
    "type": "full",
-   "exp": "暂时读不到公告，经验待确认",
-   "pay": "",
-   "duties": [],
+   "exp": "3–7 年经验",
+   "pay": "$150,000 and $225,000",
+   "duties": [
+    "Lead high-impact, non-routine analyses to enable leadership to make high-quality decisions.",
+    "Build financial and operational models - projections, scenario evaluations, and cost-benefit cases - and develop clear, defensible recommendations from them.",
+    "Author decision materials for senior executives, translating sophisticated quantitative findings into a narrative that lands."
+   ],
    "match": "mid",
    "why": [
-    "数据 / 分析 方向"
+    "数据 / 分析 方向",
+    "经验要求 3 年起，略高",
+    "提到 Economics 背景"
    ],
    "phd": false,
    "senior": true,
@@ -16838,7 +16865,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/business-analytics-lead/12042036",
      "state": "open",
-     "date": "",
+     "date": "2026-11-03",
      "seen": "2026-12-18"
     }
    ]
@@ -16854,13 +16881,19 @@
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Senior-Operations-Associate-TSS/14209",
    "cat": "交易运营 / 风险",
    "type": "full",
-   "exp": "暂时读不到公告，经验待确认",
-   "pay": "",
-   "duties": [],
-   "match": "mid",
+   "exp": "6–10 年经验",
+   "pay": "$125,000 and $200,000",
+   "duties": [
+    "Provide operational support to trading desks",
+    "Coordinate cross-functional processes and projects with internal and external partners",
+    "Resolve trade breaks in coordination with clearing brokers and counterparties"
+   ],
+   "match": "low",
    "why": [
     "交易运营 / 风险 方向",
-    "初级职称"
+    "初级职称",
+    "经验要求 6 年起，偏高",
+    "用到 Python/SQL"
    ],
    "phd": false,
    "senior": true,
@@ -16886,7 +16919,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/senior-operations-associate-tss/12042118",
      "state": "open",
-     "date": "",
+     "date": "2026-11-03",
      "seen": "2026-12-18"
     }
    ]
@@ -17376,9 +17409,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-18"
   },
   "gs-191128": {
    "key": "gs-191128",
@@ -19063,7 +19097,7 @@
    "dept": "",
    "loc": "New York, NY",
    "place": "New York, NY",
-   "posted": "2026-11-03",
+   "posted": "2026-12-18",
    "url": "https://higher.gs.com/roles/187237",
    "cat": "交易运营 / 风险",
    "type": "full",
@@ -21444,9 +21478,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-18"
   },
   "ms-549800708309": {
    "key": "ms-549800708309",
@@ -23656,7 +23691,7 @@
    "dept": "Administration",
    "loc": "Purchase, NY",
    "place": "Purchase, NY",
-   "posted": "2026-10-27",
+   "posted": "2026-12-17",
    "url": "https://morganstanley.eightfold.ai/careers/job/549799201782",
    "cat": "AI / 机器学习",
    "type": "full",
@@ -24151,9 +24186,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-18"
   },
   "citi-104651834608": {
    "key": "citi-104651834608",
@@ -28792,6 +28828,322 @@
    "sps": "",
    "note": "",
    "first": "2026-12-17",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "mlp-755960456965": {
+   "key": "mlp-755960456965",
+   "co": "mlp",
+   "title": "Quantitative Researcher",
+   "dept": "Execution Services",
+   "loc": "New York, NY",
+   "place": "New York, NY",
+   "posted": "2026-12-17",
+   "url": "https://career.mlp.com/careers/job/755960456965?domain=mlp.com",
+   "cat": "量化 / 交易",
+   "type": "full",
+   "exp": "3+ 年经验",
+   "pay": "$160,000 to $250,000",
+   "duties": [
+    "Focus on a low-latency framework for algorithmic trading to outperform existing solutions",
+    "Partner with PMs and trading stakeholders to customize execution algorithms for unique business needs",
+    "Develop a Transaction Cost Analysis (TCA) system to model and monitor complex execution dynamics"
+   ],
+   "match": "low",
+   "why": [
+    "量化 / 交易 方向",
+    "经验要求 3 年起，略高",
+    "用到 Python/SQL",
+    "提到 Economics 背景"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "mlp-755960293889": {
+   "key": "mlp-755960293889",
+   "co": "mlp",
+   "title": "AI Engineer, Technology Infrastructure",
+   "dept": "Information Technology",
+   "loc": "San Francisco, CA",
+   "place": "San Francisco, CA",
+   "posted": "2026-12-10",
+   "url": "https://career.mlp.com/careers/job/755960293889?domain=mlp.com",
+   "cat": "AI / 机器学习",
+   "type": "full",
+   "exp": "公告未写年限",
+   "pay": "",
+   "duties": [],
+   "match": "low",
+   "why": [
+    "AI / 机器学习 方向",
+    "用到 Python/SQL"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "mlp-755960118528": {
+   "key": "mlp-755960118528",
+   "co": "mlp",
+   "title": "AI Engineer",
+   "dept": "Information Technology",
+   "loc": "New York, NY",
+   "place": "New York, NY",
+   "posted": "2026-11-30",
+   "url": "https://career.mlp.com/careers/job/755960118528?domain=mlp.com",
+   "cat": "AI / 机器学习",
+   "type": "full",
+   "exp": "公告未写年限",
+   "pay": "$175,000 to $250,000",
+   "duties": [],
+   "match": "low",
+   "why": [
+    "AI / 机器学习 方向",
+    "用到 Python/SQL"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "anthropic-5446014008": {
+   "key": "anthropic-5446014008",
+   "co": "anthropic",
+   "title": "Associate Applied AI, Rotational Program",
+   "dept": "Applied AI",
+   "loc": "San Francisco, CA",
+   "place": "San Francisco, CA",
+   "posted": "2026-12-18",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+   "cat": "AI / 机器学习",
+   "type": "full",
+   "exp": "0–2 年经验",
+   "pay": "$190,000—$190,000",
+   "duties": [
+    "Build production-ready agents, Skills, and solutions using Claude’s SDK and API",
+    "Develop scalable internal and customer-facing technical assets (code examples, architectures, integration patterns)",
+    "Document and share best practices for LLM prompting, evaluation, agentic workflows, and architecture design"
+   ],
+   "match": "mid",
+   "why": [
+    "AI / 机器学习 方向",
+    "初级职称",
+    "经验要求 0 年起",
+    "用到 Python/SQL"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "yes",
+   "spq": "We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate.",
+   "sps": "job",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "gs-191673": {
+   "key": "gs-191673",
+   "co": "gs",
+   "title": "Asset & Wealth Management, Client Solutions Group, Regional Consultant, Associate - Chicago",
+   "dept": "",
+   "loc": "Chicago, IL",
+   "place": "Chicago, IL",
+   "posted": "2026-12-18",
+   "url": "https://higher.gs.com/roles/191673",
+   "cat": "BD / 客户",
+   "type": "full",
+   "exp": "2 年经验",
+   "pay": "",
+   "duties": [
+    "Effectively profile advisors to understand their practice, clients, and investment process so that we can better serve their needs as well as strategically position Goldman Sachs products/services",
+    "Conduct proactive telephone and virtual sales presentations to top tier clients and prospects, highlighting the GSAM products and value proposition with the ultimate goal of raising capital in our investment strategies.",
+    "Partner with Regional Directors (external wholesalers) to manage an assigned territory within the U.S., driving sales and assets through execution of a defined territory strategy and sales process"
+   ],
+   "match": "mid",
+   "why": [
+    "BD / 客户 方向",
+    "初级职称",
+    "经验要求 2 年起"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "gs-191724": {
+   "key": "gs-191724",
+   "co": "gs",
+   "title": "Controllers, FICC -Product Controllers, Associate, Salt Lake City",
+   "dept": "",
+   "loc": "Salt Lake City, UT",
+   "place": "Salt Lake City, UT",
+   "posted": "2026-12-18",
+   "url": "https://higher.gs.com/roles/191724",
+   "cat": "交易运营 / 风险",
+   "type": "full",
+   "exp": "3 年经验",
+   "pay": "",
+   "duties": [
+    "Perform daily, weekly, monthly profit and loss (P&L) analyses for Fixed Income, Currency, and Commodities (FICC) businesses",
+    "Analyze Profit & Loss (P&L) around trading activity and risk positions to highlight significant items to senior management and prepare P&L commentary",
+    "Assess new trades for appropriate valuation, accounting treatment, and disclosure in the financial statements"
+   ],
+   "match": "mid",
+   "why": [
+    "交易运营 / 风险 方向",
+    "初级职称",
+    "经验要求 3 年起，略高",
+    "提到 Economics 背景"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "gs-191728": {
+   "key": "gs-191728",
+   "co": "gs",
+   "title": "Corporate Treasury-Salt Lake City-Analyst-Project Management",
+   "dept": "",
+   "loc": "Salt Lake City, UT",
+   "place": "Salt Lake City, UT",
+   "posted": "2026-12-18",
+   "url": "https://higher.gs.com/roles/191728",
+   "cat": "Treasury / 融资",
+   "type": "full",
+   "exp": "0–2 年经验",
+   "pay": "",
+   "duties": [
+    "Execute strategic initiatives across corporate treasury involving cross-functional teams through all stages of a project lifecycle:Project initiation and scoping, including definition of plans, setting and managing realistic expec…",
+    "Business analysis and requirements definition",
+    "Testing and implementation, in particular user acceptance testing"
+   ],
+   "match": "high",
+   "why": [
+    "Treasury / 融资 方向",
+    "初级职称",
+    "经验要求 0 年起",
+    "提到 Economics 背景"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "ms-549802026146": {
+   "key": "ms-549802026146",
+   "co": "ms",
+   "title": "MSIM — Asset-Backed Finance — Investment Analyst/Associate",
+   "dept": "Acquisition",
+   "loc": "New York, NY",
+   "place": "New York, NY",
+   "posted": "2026-12-17",
+   "url": "https://morganstanley.eightfold.ai/careers/job/549802026146",
+   "cat": "投资 / 组合",
+   "type": "full",
+   "exp": "1–3 年经验",
+   "pay": "$110,000 and $150,000",
+   "duties": [
+    "The strategy seeks to leverage the Integrated Firm, bringing together capabilities across Morgan Stanley's Investment Management, Institutional Securities and Wealth Management divisions, including Capital Markets, Fixed Income, Trading and Investment Banking, and drawing on the breadth of the Firm'"
+   ],
+   "match": "mid",
+   "why": [
+    "投资 / 组合 方向",
+    "初级职称",
+    "经验要求 1 年起"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "citi-104770976176": {
+   "key": "citi-104770976176",
+   "co": "citi",
+   "title": "Wealth Lending Product Management Associate",
+   "dept": "",
+   "loc": "New York, NY",
+   "place": "New York, NY",
+   "posted": "2026-12-18",
+   "url": "https://jobs.citi.com/job/new-york/wealth-lending-product-management-associate/287/104770976176",
+   "cat": "产品 / 战略 / 财务",
+   "type": "full",
+   "exp": "5 年经验",
+   "pay": "",
+   "duties": [
+    "Participate in business requirement discussions, providing input and assist in comprehensive business analysis to develop detailed project documentation",
+    "Collaborate with business users and technology partners to support the definition, design, and implementation of tactical and strategic solutions, contributing to innovation and efficiency",
+    "Contribute to the creation, review and grooming of Jira stories and backlog items, ensuring clarify and alignment with business objectives"
+   ],
+   "match": "low",
+   "why": [
+    "产品 / 战略 / 财务 方向",
+    "初级职称",
+    "经验要求 5 年起，偏高"
+   ],
+   "phd": false,
+   "senior": true,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-18",
    "last": "2026-12-18",
    "open": true,
    "reopened": "",

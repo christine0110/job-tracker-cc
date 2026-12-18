@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:02-05:00",
+ "updated": "2026-12-18T14:20-05:00",
  "day": "2026-12-18",
  "started": "2026-12-17",
  "companies": [
@@ -12,7 +12,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackston"
+   "error": "CalledProcessError: curl: (22) The requested URL returned error: 429"
   },
   {
    "id": "xtx",
@@ -58,7 +58,7 @@
    "src": "",
    "asks": true,
    "checked": "2026-12-18",
-   "scanned": 199
+   "scanned": 200
   },
   {
    "id": "bam",
@@ -82,7 +82,7 @@
    "src": "",
    "asks": false,
    "checked": "2026-12-18",
-   "scanned": 33
+   "scanned": 35
   },
   {
    "id": "twosigma",
@@ -141,7 +141,7 @@
    "src": "https://www.optiver.com/join-us/jobs/",
    "asks": false,
    "checked": "2026-12-18",
-   "scanned": 133
+   "scanned": 135
   },
   {
    "id": "imc",
@@ -177,7 +177,7 @@
    "src": "https://www.anthropic.com/careers/jobs",
    "asks": false,
    "checked": "2026-12-18",
-   "scanned": 721
+   "scanned": 722
   },
   {
    "id": "blk",
@@ -188,7 +188,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/"
+   "error": "CalledProcessError: curl: (22) The requested URL returned error: 429"
   },
   {
    "id": "bridgewater",
@@ -212,7 +212,7 @@
    "src": "",
    "asks": false,
    "checked": "2026-12-18",
-   "scanned": 142
+   "scanned": 144
   },
   {
    "id": "gs",
@@ -225,7 +225,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-18",
-   "scanned": 899
+   "scanned": 921
   },
   {
    "id": "ms",
@@ -238,7 +238,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-18",
-   "scanned": 737
+   "scanned": 733
   },
   {
    "id": "jpm",
@@ -280,7 +280,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-18",
-   "scanned": 2940
+   "scanned": 2966
   },
   {
    "id": "barclays",
@@ -292,7 +292,7 @@
    "src": "https://search.jobs.barclays/faqs",
    "asks": false,
    "bank": true,
-   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/Ex"
+   "error": "CalledProcessError: curl: (22) The requested URL returned error: 429"
   },
   {
    "id": "db",
@@ -304,7 +304,7 @@
    "src": "https://careers.db.com/students-graduates/your-application/faq/",
    "asks": false,
    "bank": true,
-   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs"
+   "error": "CalledProcessError: curl: (22) The requested URL returned error: 429"
   },
   {
    "id": "ubs",
