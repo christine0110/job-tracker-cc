@@ -2,7 +2,6 @@
 and pushes that one file; the push starts the workflow, which merges it into the page.
 python3 pc.py [--force] [--dry]"""
 import datetime as dt, json, subprocess, sys, time
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -22,19 +21,24 @@ def main():
     if not DRY: sync()
     day = dt.date.today().isoformat(); f = ROOT / "pc.json"
     last = json.loads(f.read_text()) if f.exists() else {"companies": {}}
-    if "--force" not in sys.argv and all(last["companies"].get(c, {}).get("day") == day for c in ONLY): print("already done today"); return
+    todo = [c for c in ONLY if "--force" in sys.argv or last["companies"].get(c, {}).get("day") != day]
+    if not todo: print("already done today"); return
     import banks, fetch, thirdparty
     state = json.loads((ROOT / "state.json").read_text()); old = state["jobs"]
     cos = {c["id"]: c for c in json.loads((ROOT / "companies.json").read_text())}
     store, bank = banks.sources(fetch.get, fetch.relevant, lambda p: thirdparty.ld_jobs(p) or {})
-    with ThreadPoolExecutor(5) as ex: fut = {c: ex.submit(bank.get(c) or fetch.SOURCES[c]) for c in ONLY}
-    for cid, x in fut.items():
-        try:
-            raw, count = x.result() if cid in bank else (x.result(), None)
-            if not raw: raise RuntimeError("source returned 0 jobs")
-            kept = fetch.update(cid, cos[cid], raw, count, old, day, day)
-        except Exception as e: print("FAIL", cid, fetch.why(e)); continue   # the last upload stays in place
-        last["companies"][cid] = dict(day=day, scanned=cos[cid]["scanned"], jobs=[p for p in old.values() if p["co"] == cid]); print(cid, "kept", kept)
+    for wait in (0, 300, 900):   # one company at a time; a "too many requests" answer gets a long pause
+        if not todo: break
+        time.sleep(wait)
+        for n, cid in enumerate(list(todo)):
+            if n: time.sleep(15)
+            try:
+                raw, count = bank[cid]() if cid in bank else (fetch.SOURCES[cid](), None)
+                if not raw: raise RuntimeError("source returned 0 jobs")
+                kept = fetch.update(cid, cos[cid], raw, count, old, day, day)
+            except Exception as e: print("FAIL", cid, fetch.why(e)); continue   # the last upload stays in place
+            last["companies"][cid] = dict(day=day, scanned=cos[cid]["scanned"], jobs=[p for p in old.values() if p["co"] == cid]); todo.remove(cid); print(cid, "kept", kept)
+        if DRY: break
     store.save(); f.write_text(json.dumps(last, ensure_ascii=False, indent=1))
     if DRY: return
     git("add", "pc.json")
