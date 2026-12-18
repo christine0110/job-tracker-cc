@@ -5,7 +5,7 @@ on:
     - cron: "50 14 * * *"
   push:                # the home computer uploads the companies that refuse GitHub's servers
     branches: [main]
-    paths: [pc.json]
+    paths: [pc.json, site/index.html]
   workflow_dispatch:
 permissions:
   contents: write
