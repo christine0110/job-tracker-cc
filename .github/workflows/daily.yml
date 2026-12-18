@@ -3,6 +3,9 @@ on:
   schedule:            # UTC. Two entries cover New York summer and winter time; the first step picks the right one.
     - cron: "50 13 * * *"
     - cron: "50 14 * * *"
+  push:                # the home computer uploads the companies that refuse GitHub's servers
+    branches: [main]
+    paths: [pc.json]
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 env:
   TZ: America/New_York
+  MODE: ${{ github.event_name == 'push' && '--pc' || '' }}
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -31,6 +35,8 @@ jobs:
           if [ -z "$CRON" ] || [ "$CRON" = "$want" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v7
         if: steps.gate.outputs.go == 'yes'
+        with:
+          ref: main
       - uses: actions/cache@v6
         if: steps.gate.outputs.go == 'yes'
         with:
@@ -42,7 +48,7 @@ jobs:
       - name: 抓取职位
         if: steps.gate.outputs.go == 'yes'
         run: |
-          code=0; python3 fetch.py || code=$?
+          code=0; python3 fetch.py $MODE || code=$?
           if [ "$code" = 2 ]; then echo "::warning::有公司今天没有读到，保留了上一次的结果"; elif [ "$code" != 0 ]; then exit "$code"; fi
       - name: 保存结果
         if: steps.gate.outputs.go == 'yes'
@@ -69,7 +75,7 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           PAGE: ${{ steps.deploy.outputs.page_url }}
         run: |
-          title="$(python3 notify.py)"
+          title="$(python3 notify.py $MODE)"
           if [ -z "$title" ]; then echo "今天没有新岗位"; exit 0; fi
           if gh issue list --state all --limit 30 --json title --jq '.[].title' | grep -qxF "$title"; then echo "已经通知过"; exit 0; fi
           printf '\n打开网页：%s\n' "$PAGE" >> new-roles.md

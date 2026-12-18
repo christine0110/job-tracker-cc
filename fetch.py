@@ -294,7 +294,51 @@ def build(cid, c, j, k, p, day):
         type="intern" if INTERN.search(j["title"]) else "full", exp=ylabel, pay=pay, duties=duties(j["html"]), match=m, why=why, phd=phd, senior=senior,
         sp=sv, spq=sq, sps=ss, note=j.get("note", ""), first=p.get("first", day), last=day, open=True, reopened=p.get("reopened", ""), verified=True)
 
+def update(cid, c, raw, count, old, base, day):
+    """Merges one company's freshly read roles into the saved ones. -> number kept"""
+    c["checked"] = raw[0].get("asof") or day; partial = next((j["partial"] for j in raw if j.get("partial")), "")
+    if partial: c["partial"] = [partial]
+    seen = set()
+    for j in raw:
+        if j.get("keep"): seen.add(f"{cid}-{j['id']}"); old[f"{cid}-{j['id']}"]["last"] = day; continue
+        if not (j.get("us") or US.search(j["loc"])) or not relevant(j["title"]): continue
+        k = f"{cid}-{j['id']}"; seen.add(k); p = old.get(k, {"first": base}); rec = build(cid, c, j, k, p, day)
+        if "open" in p and not p["open"]: rec["reopened"] = day
+        old[k] = rec
+    for k, p in old.items():
+        if p["co"] == cid and k not in seen and p.get("open") and not partial: p["open"] = False; p["closed"] = day
+    c["scanned"] = count or len(raw); return len(seen)
+
+def why(e):
+    err = (getattr(e, "stderr", None) or b"").decode("utf-8", "replace").strip().splitlines()
+    return type(e).__name__ + ": " + (err[-1] if err else str(e))[:140]
+
+def apply_pc(pc, cos, old):
+    """Companies that refuse cloud servers are read on a home computer, which uploads pc.json (see pc.py)."""
+    for cid, d in pc["companies"].items():
+        c = cos[cid]; c.pop("error", None); c.pop("partial", None); c.update(checked=d["day"], scanned=d["scanned"])
+        if d["day"] < (TODAY - dt.timedelta(1)).isoformat(): c["partial"] = [f"由电脑读取，上次是 {d['day']}"]
+        for k in [k for k, p in old.items() if p["co"] == cid]: del old[k]
+        old.update({r["key"]: r for r in d["jobs"]}); print(f"{cid:11} from computer {d['day']}  kept {len(d['jobs'])}")
+
+def finish(state, old, cos, day):
+    cutoff = (TODAY - dt.timedelta(30)).isoformat()
+    for k in [k for k, p in old.items() if not p["open"] and p["closed"] < cutoff]: del old[k]
+    for p in old.values():   # rows closed before these fields existed
+        if "place" not in p: ps = places(p["loc"]); p.update(loc="; ".join(ps), place=brief(ps), exp=p["exp"] + "经验" if p["exp"] else "公告未写年限")
+    state["jobs"] = old; (ROOT / "state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1))
+    rows = sorted(old.values(), key=lambda j: (j["posted"] or j["first"]), reverse=True)
+    meta = dict(updated=dt.datetime.now().astimezone().isoformat(timespec="minutes"), day=day, started=state["started"], companies=list(cos.values()))
+    (ROOT / "site/meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+    (ROOT / "site/jobs.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n")
+    o = [r for r in rows if r["open"]]
+    print("open", len(o), "| default view", sum(not r["senior"] and not r["phd"] for r in o), "| new today", sum(r["first"] == day for r in o))
+
 def main():
+    pcf = ROOT / "pc.json"; pc = json.loads(pcf.read_text()) if pcf.exists() else {"companies": {}}
+    if "--pc" in sys.argv:   # a new upload arrived: merge it, read nothing else again
+        state = json.loads((ROOT / "state.json").read_text()); cos = {c["id"]: c for c in json.loads((ROOT / "site/meta.json").read_text())["companies"]}
+        apply_pc(pc, cos, state["jobs"]); return finish(state, state["jobs"], cos, TODAY.isoformat())
     cos = {c["id"]: c for c in json.loads((ROOT / "companies.json").read_text())}
     sp = ROOT / "state.json"
     state = json.loads(sp.read_text()) if sp.exists() else {"jobs": {}, "started": TODAY.isoformat()}
@@ -303,8 +347,9 @@ def main():
     third = pool.submit(thirdparty.collect, get, relevant)
     seeded = set(state.setdefault("seeded", sorted({p["co"] for p in old.values()})))
     store, bank = banks.sources(get, relevant, lambda p: thirdparty.ld_jobs(p) or {}, [k[4:] for k, p in old.items() if p["co"] == "ubs" and p["open"]])
-    bpool = ThreadPoolExecutor(8); bfut = {cid: bpool.submit(fn) for cid, fn in bank.items()}
-    futures = {**{cid: pool.submit(fn) for cid, fn in SOURCES.items()}, **bfut}
+    fresh = {cid for cid, d in pc["companies"].items() if d["day"] >= (TODAY - dt.timedelta(1)).isoformat()}   # already read on the computer
+    bpool = ThreadPoolExecutor(8); bfut = {cid: bpool.submit(fn) for cid, fn in bank.items() if cid not in fresh}
+    futures = {**{cid: pool.submit(fn) for cid, fn in SOURCES.items() if cid not in fresh}, **bfut}
     for cid, fut in futures.items():
         c = cos[cid]
         try:
@@ -312,21 +357,13 @@ def main():
             if cid in bank: raw, count = raw
             if not raw: raise RuntimeError("source returned 0 jobs")
         except Exception as e:
-            c["error"] = type(e).__name__ + ": " + str(e)[:140]
+            if cid in pc["companies"]: continue   # older upload from the computer is used below
+            c["error"] = why(e)
             print("FAIL", cid, c["error"], file=sys.stderr); continue   # keep yesterday's rows, never mark them closed
-        c["checked"] = raw[0].get("asof") or day; partial = next((j["partial"] for j in raw if j.get("partial")), "")
-        if partial: c["partial"] = [partial]
+        pc["companies"].pop(cid, None)
         base = day if cid in seeded else state["started"]   # a newly added company is not "new today"
-        seen = set()
-        for j in raw:
-            if j.get("keep"): seen.add(f"{cid}-{j['id']}"); old[f"{cid}-{j['id']}"]["last"] = day; continue
-            if not (j.get("us") or US.search(j["loc"])) or not relevant(j["title"]): continue
-            k = f"{cid}-{j['id']}"; seen.add(k); p = old.get(k, {"first": base}); rec = build(cid, c, j, k, p, day)
-            if "open" in p and not p["open"]: rec["reopened"] = day
-            old[k] = rec
-        for k, p in old.items():
-            if p["co"] == cid and k not in seen and p.get("open") and not partial: p["open"] = False; p["closed"] = day
-        seeded.add(cid); c["scanned"] = count or len(raw); print(f"{cid:11} scanned {c['scanned']:4}  kept {len(seen)}")
+        kept = update(cid, c, raw, count, old, base, day); seeded.add(cid); print(f"{cid:11} scanned {c['scanned']:4}  kept {kept}")
+    apply_pc(pc, cos, old)
     tp, tpfail = third.result()
     for k in [k for k, p in old.items() if not p.get("verified", True)]: del old[k]   # drop rows from the old search-based method
     for cid, rows in tp.items():
@@ -344,18 +381,7 @@ def main():
         for k, p in old.items():
             if p["co"] == cid and k not in seen and p.get("open") and not tpfail[cid]: p["open"] = False; p["closed"] = day
         print(f"{cid:11} third-party kept {len(seen)}")
-    cutoff = (TODAY - dt.timedelta(30)).isoformat()
-    for k in [k for k, p in old.items() if not p["open"] and p["closed"] < cutoff]: del old[k]
-    for p in old.values():   # rows closed before these fields existed
-        if "place" not in p: ps = places(p["loc"]); p.update(loc="; ".join(ps), place=brief(ps), exp=p["exp"] + "经验" if p["exp"] else "公告未写年限")
-    store.save(); state["seeded"] = sorted(seeded)
-    state["jobs"] = old; sp.write_text(json.dumps(state, ensure_ascii=False, indent=1))
-    rows = sorted(old.values(), key=lambda j: (j["posted"] or j["first"]), reverse=True)
-    meta = dict(updated=dt.datetime.now().astimezone().isoformat(timespec="minutes"), day=day, started=state["started"], companies=list(cos.values()))
-    (ROOT / "site/meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
-    (ROOT / "site/jobs.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n")
-    o = [r for r in rows if r["open"]]
-    print("open", len(o), "| default view", sum(not r["senior"] and not r["phd"] for r in o), "| new today", sum(r["first"] == day for r in o))
+    store.save(); state["seeded"] = sorted(seeded); finish(state, old, cos, day)
     errs = [c["name"] for c in cos.values() if c.get("error")]
     if errs: print("SOURCES FAILED:", ", ".join(errs)); sys.exit(2)
 if __name__ == "__main__": main()
