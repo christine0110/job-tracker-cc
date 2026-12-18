@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:25-05:00",
+ "updated": "2026-12-18T04:00-05:00",
  "day": "2026-12-18",
  "started": "2026-12-17",
  "companies": [
@@ -266,7 +266,8 @@
    "src": "https://careers.bankofamerica.com/en-us/students/application-process",
    "asks": false,
    "bank": true,
-   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://careers.bankofamerica.com/services/jobssearchservle"
+   "checked": "2026-12-18",
+   "scanned": 1779
   },
   {
    "id": "citi",
