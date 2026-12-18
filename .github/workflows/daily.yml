@@ -1,0 +1,76 @@
+name: 每日更新
+on:
+  schedule:            # UTC. Two entries cover New York summer and winter time; the first step picks the right one.
+    - cron: "50 13 * * *"
+    - cron: "50 14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily
+  cancel-in-progress: false
+env:
+  TZ: America/New_York
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: 确认是纽约时间上午 10 点这一次
+        id: gate
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          want="50 14 * * *"; [ "$(date +%z)" = "-0400" ] && want="50 13 * * *"
+          if [ -z "$CRON" ] || [ "$CRON" = "$want" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v7
+        if: steps.gate.outputs.go == 'yes'
+      - uses: actions/cache@v6
+        if: steps.gate.outputs.go == 'yes'
+        with:
+          path: |
+            banks.json
+            thirdparty.json
+          key: texts-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: texts-
+      - name: 抓取职位
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          code=0; python3 fetch.py || code=$?
+          if [ "$code" = 2 ]; then echo "::warning::有公司今天没有读到，保留了上一次的结果"; elif [ "$code" != 0 ]; then exit "$code"; fi
+      - name: 保存结果
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json site/jobs.json site/meta.json
+          git diff --cached --quiet || git commit -m "每日更新 $(date +%F)"
+          git pull --rebase && git push
+      - uses: actions/configure-pages@v6
+        if: steps.gate.outputs.go == 'yes'
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.gate.outputs.go == 'yes'
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        if: steps.gate.outputs.go == 'yes'
+      - name: 通知新岗位
+        if: steps.gate.outputs.go == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          PAGE: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          title="$(python3 notify.py)"
+          if [ -z "$title" ]; then echo "今天没有新岗位"; exit 0; fi
+          if gh issue list --state all --limit 30 --json title --jq '.[].title' | grep -qxF "$title"; then echo "已经通知过"; exit 0; fi
+          printf '\n打开网页：%s\n' "$PAGE" >> new-roles.md
+          gh issue create --title "$title" --body-file new-roles.md --assignee "$OWNER"
