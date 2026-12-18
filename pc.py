@@ -5,7 +5,8 @@ import datetime as dt, json, subprocess, sys, threading, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-ONLY = ("blackstone", "blk", "bofa", "barclays", "db")
+# Workday sites (Blackstone, BlackRock, Barclays, Deutsche Bank) answer with a bot check: do not add them here.
+ONLY = ("bofa",)
 DRY = "--dry" in sys.argv
 git = lambda *a: subprocess.run(["git", "-C", str(ROOT), *a], check=True, capture_output=True, text=True, timeout=120).stdout
 
