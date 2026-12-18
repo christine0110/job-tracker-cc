@@ -13551,7 +13551,7 @@
    "open": true,
    "reopened": "",
    "verified": true,
-   "xv": "conflict",
+   "xv": "multi",
    "xs": [
     {
      "src": "Wall Street Quants",
@@ -13565,6 +13565,13 @@
      "link": "https://github.com/SimplifyJobs",
      "state": "removed",
      "date": "2026-07-01",
+     "seen": "2026-12-18"
+    },
+    {
+     "src": "Built In",
+     "link": "https://builtin.com/job/quantitative-researcher-phd-graduate-europe/6554866",
+     "state": "open",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -13731,18 +13738,16 @@
    "co": "citadel",
    "title": "Quantitative Research Analyst – Intern",
    "dept": "",
-   "loc": "New York, NY; Miami, FL; Greenwich, CT",
+   "loc": "New York, NY; Greenwich, CT; Miami, FL",
    "place": "New York, NY 等 3 地",
    "posted": "2026-07-01",
    "url": "https://www.citadel.com/careers/details/quantitative-research-analyst-intern-us",
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "$4,500 - $5,800 / 周",
+   "pay": "",
    "duties": [
-    "Conceptualize valuation strategies, develop, and continuously improve upon mathematical models and help translate algorithms into code",
-    "Back test and implement trading models and signals in a live trading environment",
-    "Use unconventional data sources to drive innovation"
+    "You will be able to indicate your timing preference in the application."
    ],
    "match": "mid",
    "why": [
@@ -13780,9 +13785,9 @@
     },
     {
      "src": "Built In",
-     "link": "https://builtin.com/job/quantitative-research-analyst-intern-us/10064248",
+     "link": "https://builtin.com/job/quantitative-research-analyst-intern-bs-ms-europe/6554855",
      "state": "open",
-     "date": "2026-11-10",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -13792,18 +13797,16 @@
    "co": "citadel",
    "title": "Quantitative Researcher – PhD Intern",
    "dept": "",
-   "loc": "New York, NY; Miami, FL; Houston, TX; Greenwich, CT",
+   "loc": "New York, NY; Greenwich, CT; Houston, TX; Miami, FL",
    "place": "New York, NY 等 4 地",
    "posted": "2026-07-19",
    "url": "https://www.citadel.com/careers/details/quantitative-researcher-phd-intern-us",
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "$4,300 - $5,800 / 周",
+   "pay": "",
    "duties": [
-    "Conceptualize valuation strategies, develop and continuously improve upon mathematical models, and help translate algorithms into code",
-    "Back test and implement trading models and signals in a live trading environment",
-    "Use unconventional data sources to drive innovation"
+    "You will be able to indicate your timing preference in the application."
    ],
    "match": "low",
    "why": [
@@ -13844,7 +13847,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-phd-intern-us/6217693",
      "state": "open",
-     "date": "2026-11-10",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -13854,18 +13857,16 @@
    "co": "citadel",
    "title": "Quantitative Trader: Equity Quantitative Research – Intern",
    "dept": "",
-   "loc": "New York, NY; Miami, FL; Greenwich, CT",
+   "loc": "New York, NY; Greenwich, CT; Miami, FL",
    "place": "New York, NY 等 3 地",
    "posted": "2026-07-07",
    "url": "https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us",
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "$234,000 - $301,600",
+   "pay": "",
    "duties": [
-    "Partner with quantitative researchers and engineers to turn research into production trading strategies.",
-    "Conduct research to find where the portfolio is leaving money on the table and to generate additional returns from existing strategies.",
-    "Manage portfolio-level risk and exposures in real time, adapting allocation as market conditions change to protect and grow PnL."
+    "Equity Quantitative Research (EQR) seeks to capitalize on market inefficiencies identified through a combination of structural analysis, leading-edge quantitative research and technology."
    ],
    "match": "mid",
    "why": [
@@ -13904,7 +13905,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-trader-equity-quantitative-research-intern-us/10079706",
      "state": "open",
-     "date": "2026-10-15",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -13956,8 +13957,8 @@
    "co": "citadel",
    "title": "Commodities Portfolio Manager",
    "dept": "",
-   "loc": "Houston, TX; Singapore, Singapore, SGP; Greenwich, CT; London, England, GBR",
-   "place": "Houston, TX 等 4 地",
+   "loc": "Greenwich, CT; Houston, TX; London, England, GB; Singapore, SG",
+   "place": "Greenwich, CT 等 4 地",
    "posted": "2026-07-19",
    "url": "https://www.citadel.com/careers/details/commodities-portfolio-manager",
    "cat": "投资 / 组合",
@@ -13965,9 +13966,7 @@
    "exp": "公告未写年限",
    "pay": "",
    "duties": [
-    "Develop and execute trading strategies for a commodities portfolio",
-    "Assist the analysis team in developing and enhancing analytical processes",
-    "Improve and scale portfolio risk taking"
+    "Key Responsibilities Develop and execute trading strategies for a commodities portfolio Assist the analysis team in developing and enhancing analytical processes Improve and scale portfolio risk taking Participate in portfolio construction and risk-taking decisions Identify short and longer term opp"
    ],
    "match": "mid",
    "why": [
@@ -13999,7 +13998,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/commodities-portfolio-manager/8675344",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14182,18 +14181,16 @@
    "co": "citadel",
    "title": "Quantitative Research Engineer – PhD Intern",
    "dept": "",
-   "loc": "New York, NY; Miami, FL; Houston, TX; Greenwich, CT",
+   "loc": "New York, NY; Greenwich, CT; Houston, TX; Miami, FL",
    "place": "New York, NY 等 4 地",
    "posted": "2026-07-01",
    "url": "https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-us",
    "cat": "AI / 机器学习",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "$4,800 - $5,300 / 周",
+   "pay": "",
    "duties": [
-    "Design, develop, test, and deploy elegant software solutions for automated trading systems",
-    "Partner with the Quantitative Research team to define priorities and deliver custom software solutions",
-    "PhD degree in computer science, mathematics, statistics, physics, or another highly quantitative field"
+    "We seek candidates with a proven track record of excellence in their field and a strong desire to apply their advanced software engineering skills to systematic investing."
    ],
    "match": "low",
    "why": [
@@ -14232,9 +14229,9 @@
     },
     {
      "src": "Built In",
-     "link": "https://builtin.com/job/quantitative-research-engineer-phd-intern-us/6533483",
+     "link": "https://builtin.com/job/quantitative-research-engineer-phd-intern-europe/10213858",
      "state": "open",
-     "date": "2026-11-10",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14306,19 +14303,15 @@
    "co": "citadel",
    "title": "Global Quantitative Strategies (GQS) | Machine Learning Researcher",
    "dept": "",
-   "loc": "New York, NY; Singapore, Singapore, SGP",
-   "place": "New York, NY / Singapore, Singapore, SGP",
+   "loc": "New York, NY; Singapore, SG",
+   "place": "New York, NY / Singapore, SG",
    "posted": "2026-10-09",
    "url": "https://www.citadel.com/careers/details/global-quantitative-strategies-gqs-machine-learning-researcher",
    "cat": "AI / 机器学习",
    "type": "full",
    "exp": "公告未写年限",
    "pay": "$300,000 to $350,000",
-   "duties": [
-    "Advanced degree in Computer Science, Machine Learning, Mathematics, Statistics, Engineering, Physics, or a related quantitative field",
-    "Proven ability to conduct innovative and impactful research focused on solving real-world problems",
-    "Deep expertise in machine learning and deep learning, such as sequence modeling, large language models, or reinforcement learning"
-   ],
+   "duties": [],
    "match": "low",
    "why": [
     "AI / 机器学习 方向",
@@ -14348,7 +14341,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/global-quantitative-strategies-gqs-machine-learning-researcher/11595801",
      "state": "open",
-     "date": "2026-11-10",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14367,9 +14360,7 @@
    "exp": "公告未写年限",
    "pay": "$275,000 to $350,000",
    "duties": [
-    "Bachelor's, Master's, or PhD degree in Computer Science, Engineering, Mathematics, Statistics, Machine Learning, or an equivalent technical field",
-    "Strong programming skills in Python and experience with C++, CUDA, or other performance-oriented technologies",
-    "Experience designing, implementing, training, or optimizing machine learning models, particularly deep learning models"
+    "In this role, you will collaborate closely with Quantitative Researchers and Quantitative Research Engineers to design, build, optimize, and scale the models and modeling systems that power research and production workflows."
    ],
    "match": "low",
    "why": [
@@ -14400,7 +14391,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/global-quantitative-strategies-gqs-machine-learning-engineer/11595795",
      "state": "open",
-     "date": "2026-10-09",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14417,11 +14408,9 @@
    "cat": "数据 / 分析",
    "type": "full",
    "exp": "0–2 年经验",
-   "pay": "$120,000 to $125,000",
+   "pay": "$125,000",
    "duties": [
-    "Execute Investment Research: Deliver data cuts, refreshes, mappings, cohort analyses, seasonality work, and recurring data pulls.",
-    "Build and Extend Decision Tools: Create and maintain investor-facing trackers, dashboards, and workflows; add companies, products, geographies, KPIs, and views.",
-    "Analyze Alternative Data: Query, clean, transform, and analyze datasets using statistical and time-series methods."
+    "In this early-career role, you will apply a strong computer science or engineering foundation to real investment questions."
    ],
    "match": "high",
    "why": [
@@ -14460,7 +14449,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/sector-data-scientist-central-team/10436816",
      "state": "open",
-     "date": "2026-10-15",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14479,15 +14468,11 @@
    "exp": "公告未写年限",
    "pay": "$200,000 to $300,000",
    "duties": [
-    "Innovation: Stay at the frontier of quantitative and AI/ML methods, applying cutting-edge academic and industry research to maximize utilization of large-scale data for real-world investment opportunities.",
-    "Model Development: Build analysis tools and statistical models around petabyte scale alternative datasets ranging from high frequency sensor data to unstructured event data gathered from the real world to predict economic events a…",
-    "Signal Research: Partner with investment teams to test hypotheses, validate signals, and integrate findings into systematic and discretionary strategies."
+    "As a Quantitative Researcher in DSG, you will build advanced models to infer how the real world evolves from noisy and complex data sources and work with investment teams to apply our insights to critical investment problems across Citadel’s investment strategies."
    ],
    "match": "mid",
    "why": [
-    "数据 / 分析 方向",
-    "用到 Python/SQL",
-    "提到 Economics 背景"
+    "数据 / 分析 方向"
    ],
    "phd": false,
    "senior": false,
@@ -14513,7 +14498,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-data-strategies-group/8597586",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14532,14 +14517,11 @@
    "exp": "公告未写年限",
    "pay": "$200,000 to $250,000",
    "duties": [
-    "Innovation: Stay at the frontier of quantitative methods, contributing to the advancement of tools, libraries, and best practices for quantitative development across Citadel.",
-    "Research Enablement: Partner with quantitative researchers to design knowledge graphs, set up efficient infrastructure and research workflow, and optimize production code.",
-    "Custom Tools Development and Product Mindset: Design and build efficient custom tools (\"prototypes\") to quickly deliver research insights from alternative data to investment teams, aligned to the needs of those teams."
+    "As a Quantitative Developer in DSG, you will work directly with quantitative researchers and investment teams to apply our insights to critical investment problems across Citadel’s investment strategies."
    ],
    "match": "mid",
    "why": [
-    "数据 / 分析 方向",
-    "用到 Python/SQL"
+    "数据 / 分析 方向"
    ],
    "phd": false,
    "senior": false,
@@ -14565,7 +14547,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-developer-data-strategies-group/7770382",
      "state": "open",
-     "date": "2026-11-04",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14583,11 +14565,7 @@
    "type": "full",
    "exp": "应届生",
    "pay": "$235,000 to $300,000",
-   "duties": [
-    "Conceptualize valuation strategies, develop, and continuously improve upon mathematical models and help translate algorithms into code",
-    "Back test and implement trading models and signals in a live trading environment",
-    "Use unconventional data sources to drive innovation"
-   ],
+   "duties": [],
    "match": "low",
    "why": [
     "量化 / 交易 方向",
@@ -14627,7 +14605,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-phd-graduate-us/6532907",
      "state": "open",
-     "date": "2026-08-18",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14756,11 +14734,9 @@
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "博士后",
-   "pay": "$234,000 - $301,600",
+   "pay": "",
    "duties": [
-    "Conceptualize valuation strategies, develop and continuously improve upon mathematical models, and help translate algorithms into code",
-    "Back test and implement trading models and signals in a live trading environment",
-    "Use unconventional data sources to drive innovation"
+    "You will be able to indicate your timing preference in the application."
    ],
    "match": "mid",
    "why": [
@@ -14800,7 +14776,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-post-doctoral-intern-us/11197868",
      "state": "open",
-     "date": "2026-11-06",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14817,12 +14793,8 @@
    "cat": "投资 / 组合",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "$3,800 - $4,300 / 周",
-   "duties": [
-    "Develop in-depth fundamental knowledge of a sector or industry, as well as broad base knowledge of financial markets",
-    "Identify pricing inefficiencies and collaborate with traders to monetize predictions",
-    "Identify new sources of data and transform unstructured data sets into signals"
-   ],
+   "pay": "",
+   "duties": [],
    "match": "high",
    "why": [
     "投资 / 组合 方向",
@@ -14861,7 +14833,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/trading-fundamental-analyst-intern-us/10768118",
      "state": "open",
-     "date": "2026-08-20",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -14878,11 +14850,9 @@
    "cat": "量化 / 交易",
    "type": "intern",
    "exp": "在读学生",
-   "pay": "$4,300 - $5,800 / 周",
+   "pay": "",
    "duties": [
-    "Conceptualize valuation strategies, develop and continuously improve upon mathematical models, and help translate algorithms into code",
-    "Back test and implement trading models and signals in a live trading environment",
-    "Use unconventional data sources to drive innovation"
+    "You will be able to indicate your timing preference in the application."
    ],
    "match": "low",
    "why": [
@@ -14923,7 +14893,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-phd-intern-us/6218465",
      "state": "open",
-     "date": "2026-11-06",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -15054,9 +15024,7 @@
    "exp": "公告未写年限",
    "pay": "$125,000 to $225,000",
    "duties": [
-    "Working with trading teams to process trade execution across the trade lifecycle",
-    "Working in a team environment that closely integrates trading, technology and operational excellence",
-    "Working with the sales and trading desk to manage risk breaks, assist with executions and middle office functions"
+    "Role Overview: The candidate would be responsible for the day-to-day support functions of the trading desk including trade booking, trade reconciliation, and new desk functionality."
    ],
    "match": "mid",
    "why": [
@@ -15087,7 +15055,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/rates-trading-assistant/12272935",
      "state": "open",
-     "date": "2026-11-16",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -15361,9 +15329,7 @@
    "exp": "2+ 年经验",
    "pay": "",
    "duties": [
-    "Grow/maintain internal library for deep learning.",
-    "Work with researchers to understand their needs and add new functionality.",
-    "Work with HPC experts to optimize the largest existing workflows and deliver training speed improvements and cost savings."
+    "Role Summary As a ML/Research Engineer at Citadel Securities, you will work closely with researchers to design and build the next generation library for deep learning within the firm."
    ],
    "match": "mid",
    "why": [
@@ -15395,7 +15361,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/machine-learning-engineer/6416407",
      "state": "open",
-     "date": "2026-08-22",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -15414,9 +15380,7 @@
    "exp": "3+ 年经验",
    "pay": "",
    "duties": [
-    "Data Exploration and Visualization: Conduct thorough data analysis and create visualizations to understand data patterns and trends",
-    "Predictive Modeling: Develop and implement machine learning models to predict outcomes and optimize business processes",
-    "Experimentation: Design and execute experiments to test hypotheses and validate model performance"
+    "Role Summary: As a Data Scientist at Citadel Securities, you will play a crucial role in analyzing complex datasets to extract valuable insights, build predictive models, and inform strategic business decisions."
    ],
    "match": "mid",
    "why": [
@@ -15448,7 +15412,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/data-scientist/6233116",
      "state": "open",
-     "date": "2026-08-22",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -15467,9 +15431,7 @@
    "exp": "公告未写年限",
    "pay": "",
    "duties": [
-    "Conduct cutting-edge research and development in machine learning, with a focus on large language models (LLMs) and Deep learning and their applications in quantitative finance.",
-    "Design, implement, and optimize machine learning models for performance and scalability, particularly in financial contexts.",
-    "Collaborate with cross-functional teams to integrate ML solutions into business processes and trading strategies."
+    "Key Responsibilities: • Conduct cutting-edge research and development in machine learning, with a focus on large language models (LLMs) and Deep learning and their applications in quantitative finance."
    ],
    "match": "low",
    "why": [
@@ -15500,7 +15462,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/deep-learning-ml-researcher/7393790",
      "state": "open",
-     "date": "2026-08-15",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -15535,7 +15497,7 @@
    "note": "第三方没有给出官网链接，请到公司官网搜索同名岗位",
    "first": "2026-12-17",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
    "verified": true,
    "xv": "conflict",
@@ -15554,7 +15516,8 @@
      "date": "2026-08-22",
      "seen": "2026-12-18"
     }
-   ]
+   ],
+   "closed": "2026-12-18"
   },
   "citsec-data-engineer-research-senior": {
    "key": "citsec-data-engineer-research-senior",
@@ -15587,7 +15550,7 @@
    "note": "第三方没有给出官网链接，请到公司官网搜索同名岗位",
    "first": "2026-12-17",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
    "verified": true,
    "xv": "single",
@@ -15599,7 +15562,8 @@
      "date": "2026-08-18",
      "seen": "2026-12-18"
     }
-   ]
+   ],
+   "closed": "2026-12-18"
   },
   "citsec-analyst-support-trade": {
    "key": "citsec-analyst-support-trade",
@@ -15779,7 +15743,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-full-time-campus-hire/12042054",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -15901,7 +15865,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/structured-credit-analyst/12042060",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -15974,7 +15938,7 @@
    "dept": "",
    "loc": "New York, NY",
    "place": "New York, NY",
-   "posted": "2026-11-03",
+   "posted": "2026-12-05",
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Quantitative-Macro/14298",
    "cat": "量化 / 交易",
    "type": "full",
@@ -16016,13 +15980,6 @@
      "link": "https://www.hft-jobs.com/jobs/4569372/quantitative-researcher-quantitative-macro-two-sigma-new-york",
      "state": "open",
      "date": "2026-12-05",
-     "seen": "2026-12-18"
-    },
-    {
-     "src": "Built In",
-     "link": "https://builtin.com/job/quantitative-researcher-quantitative-macro-fixed-income/12042110",
-     "state": "open",
-     "date": "2026-11-03",
      "seen": "2026-12-18"
     }
    ]
@@ -16082,7 +16039,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-quantitative-fixed-income/12912067",
      "state": "open",
-     "date": "2026-12-05",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16199,7 +16156,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher/13179348",
      "state": "open",
-     "date": "2026-12-11",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16260,7 +16217,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-execution-modeling/12042094",
      "state": "open",
-     "date": "2026-12-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16373,7 +16330,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-experienced-hire/12042049",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16427,7 +16384,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-etfs-and-passive-flows/12042100",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16468,7 +16425,7 @@
    "open": true,
    "reopened": "",
    "verified": true,
-   "xv": "multi",
+   "xv": "conflict",
    "xs": [
     {
      "src": "Wall Street Quants",
@@ -16488,7 +16445,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/ai-research-scientist-campus-full-time/12042091",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16615,7 +16572,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/data-strategist/13362796",
      "state": "open",
-     "date": "2026-12-15",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16674,7 +16631,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-ai-scientist/12435656",
      "state": "open",
-     "date": "2026-11-24",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16787,7 +16744,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/quantitative-researcher-machine-learning/12042048",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16799,24 +16756,19 @@
    "dept": "",
    "loc": "New York, NY",
    "place": "New York, NY",
-   "posted": "2026-11-13",
+   "posted": "2026-11-17",
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Compensation-Strategy-Partner/14310",
    "cat": "产品 / 战略 / 财务",
    "type": "full",
-   "exp": "7 年经验",
-   "pay": "$165,000 and $250,000",
-   "duties": [
-    "In this role you will partner with internal stakeholders to align on the firm's pay and rewards framework with its overarching business goals, financial constraints, and talent retention needs",
-    "Providing compensation support to the HR and business leadership teams including, and not limited to, comp program design, administration, reporting, planning, firmwide budgeting and specific analyses.",
-    "Leading the year-end compensation process from start to end across multiple business areas."
-   ],
+   "exp": "暂时读不到公告，经验待确认",
+   "pay": "",
+   "duties": [],
    "match": "low",
    "why": [
-    "产品 / 战略 / 财务 方向",
-    "经验要求 7 年起，偏高"
+    "产品 / 战略 / 财务 方向"
    ],
    "phd": false,
-   "senior": true,
+   "senior": false,
    "sp": "unknown",
    "spq": "",
    "sps": "",
@@ -16839,7 +16791,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/compensation-strategy-partner/12212239",
      "state": "open",
-     "date": "2026-11-13",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16851,22 +16803,16 @@
    "dept": "",
    "loc": "New York, NY",
    "place": "New York, NY",
-   "posted": "2026-11-03",
+   "posted": "2026-11-17",
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Business-Analytics-Lead/14370",
    "cat": "数据 / 分析",
    "type": "full",
-   "exp": "3–7 年经验",
-   "pay": "$150,000 and $225,000",
-   "duties": [
-    "Lead high-impact, non-routine analyses to enable leadership to make high-quality decisions.",
-    "Build financial and operational models - projections, scenario evaluations, and cost-benefit cases - and develop clear, defensible recommendations from them.",
-    "Author decision materials for senior executives, translating sophisticated quantitative findings into a narrative that lands."
-   ],
+   "exp": "暂时读不到公告，经验待确认",
+   "pay": "",
+   "duties": [],
    "match": "mid",
    "why": [
-    "数据 / 分析 方向",
-    "经验要求 3 年起，略高",
-    "提到 Economics 背景"
+    "数据 / 分析 方向"
    ],
    "phd": false,
    "senior": true,
@@ -16892,7 +16838,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/business-analytics-lead/12042036",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -16908,19 +16854,13 @@
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Senior-Operations-Associate-TSS/14209",
    "cat": "交易运营 / 风险",
    "type": "full",
-   "exp": "6–10 年经验",
-   "pay": "$125,000 and $200,000",
-   "duties": [
-    "Provide operational support to trading desks",
-    "Coordinate cross-functional processes and projects with internal and external partners",
-    "Resolve trade breaks in coordination with clearing brokers and counterparties"
-   ],
-   "match": "low",
+   "exp": "暂时读不到公告，经验待确认",
+   "pay": "",
+   "duties": [],
+   "match": "mid",
    "why": [
     "交易运营 / 风险 方向",
-    "初级职称",
-    "经验要求 6 年起，偏高",
-    "用到 Python/SQL"
+    "初级职称"
    ],
    "phd": false,
    "senior": true,
@@ -16946,7 +16886,7 @@
      "src": "Built In",
      "link": "https://builtin.com/job/senior-operations-associate-tss/12042118",
      "state": "open",
-     "date": "2026-11-03",
+     "date": "",
      "seen": "2026-12-18"
     }
    ]
@@ -27949,7 +27889,7 @@
    "note": "第三方没有给出官网链接，请到公司官网搜索同名岗位",
    "first": "2026-12-18",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
    "verified": true,
    "xv": "single",
@@ -27961,7 +27901,8 @@
      "date": "2026-11-02",
      "seen": "2026-12-18"
     }
-   ]
+   ],
+   "closed": "2026-12-18"
   },
   "citadel-global-gqs-quantitative-researcher-strategies": {
    "key": "citadel-global-gqs-quantitative-researcher-strategies",
@@ -27994,7 +27935,7 @@
    "note": "第三方没有给出官网链接，请到公司官网搜索同名岗位",
    "first": "2026-12-18",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
    "verified": true,
    "xv": "single",
@@ -28006,7 +27947,8 @@
      "date": "2026-11-04",
      "seen": "2026-12-18"
     }
-   ]
+   ],
+   "closed": "2026-12-18"
   },
   "bridgewater-8937917002": {
    "key": "bridgewater-8937917002",

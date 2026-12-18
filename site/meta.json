@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:47-05:00",
+ "updated": "2026-12-18T03:25-05:00",
  "day": "2026-12-18",
  "started": "2026-12-17",
  "companies": [
@@ -12,8 +12,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-18",
-   "scanned": 82
+   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackston"
   },
   {
    "id": "xtx",
@@ -189,8 +188,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-18",
-   "scanned": 129
+   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/"
   },
   {
    "id": "bridgewater",
@@ -227,7 +225,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-18",
-   "scanned": 897
+   "scanned": 899
   },
   {
    "id": "ms",
@@ -240,7 +238,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-18",
-   "scanned": 735
+   "scanned": 737
   },
   {
    "id": "jpm",
@@ -268,8 +266,7 @@
    "src": "https://careers.bankofamerica.com/en-us/students/application-process",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-18",
-   "scanned": 1779
+   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://careers.bankofamerica.com/services/jobssearchservle"
   },
   {
    "id": "citi",
@@ -282,7 +279,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-18",
-   "scanned": 2960
+   "scanned": 2940
   },
   {
    "id": "barclays",
@@ -294,8 +291,7 @@
    "src": "https://search.jobs.barclays/faqs",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-18",
-   "scanned": 78
+   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/Ex"
   },
   {
    "id": "db",
@@ -307,8 +303,7 @@
    "src": "https://careers.db.com/students-graduates/your-application/faq/",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-18",
-   "scanned": 144
+   "error": "CalledProcessError: Command '['curl', '-sSL', '--fail', '--retry', '2', '-m', '60', '--compressed', 'https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs"
   },
   {
    "id": "ubs",
@@ -321,7 +316,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-18",
-   "scanned": 610
+   "scanned": 608
   }
  ]
 }
