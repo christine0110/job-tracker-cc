@@ -29180,7 +29180,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29215,7 +29215,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29253,7 +29253,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29289,7 +29289,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29325,7 +29325,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29360,7 +29360,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29396,7 +29396,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29432,7 +29432,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29468,7 +29468,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29504,7 +29504,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29540,7 +29540,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29576,7 +29576,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29612,7 +29612,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29649,7 +29649,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29683,7 +29683,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29719,7 +29719,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29755,7 +29755,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29792,7 +29792,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29830,9 +29830,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-18",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-19"
   },
   "bofa-26036939": {
    "key": "bofa-26036939",
@@ -29865,7 +29866,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29901,7 +29902,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29937,7 +29938,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -29973,7 +29974,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30009,7 +30010,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30045,7 +30046,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30081,7 +30082,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30117,7 +30118,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30153,7 +30154,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30190,7 +30191,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30227,7 +30228,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30297,7 +30298,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30333,7 +30334,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30370,7 +30371,7 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
@@ -30407,7 +30408,183 @@
    "sps": "company",
    "note": "",
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "bofa-26046562": {
+   "key": "bofa-26046562",
+   "co": "bofa",
+   "title": "Commercial Credit Analyst - Business Banking Credit",
+   "dept": "Enterprise Credit",
+   "loc": "Atlanta, GA",
+   "place": "Atlanta, GA",
+   "posted": "2026-12-18",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26046562/commercial-credit-analyst-business-banking-credit-multiple-locations",
+   "cat": "投资 / 组合",
+   "type": "full",
+   "exp": "公告未写年限",
+   "pay": "$70,000 - $95,800",
+   "duties": [
+    "Analyzes client financial information, identification/mitigation of potential risks, compliance with regulatory requirements and evaluation of collateral in determination of credit worthiness",
+    "Completes monitoring activities via analysis of clients’ financial performance and collateral evaluation to ensure appropriate requirements are met",
+    "Listens in to client meetings to develop a deeper understanding of the client's business, management team, and past and future performance"
+   ],
+   "match": "mid",
+   "why": [
+    "投资 / 组合 方向",
+    "初级职称"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "varies",
+   "spq": "Please refer to the job description, as sponsorship availability may vary by role.",
+   "sps": "company",
+   "note": "",
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "bofa-26046538": {
+   "key": "bofa-26046538",
+   "co": "bofa",
+   "title": "Commercial Credit Analyst - Global Commercial Banking",
+   "dept": "Enterprise Credit",
+   "loc": "Paramus, NJ",
+   "place": "Paramus, NJ",
+   "posted": "2026-12-18",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26046538/commercial-credit-analyst-global-commercial-banking-multiple-locations",
+   "cat": "投资 / 组合",
+   "type": "full",
+   "exp": "公告未写年限",
+   "pay": "$74,000 - $84,100",
+   "duties": [
+    "Analyzes client financial information, identification/mitigation of potential risks, compliance with regulatory requirements and evaluation of collateral in determination of credit worthiness",
+    "Completes monitoring activities via analysis of clients’ financial performance and collateral evaluation to ensure appropriate requirements are met",
+    "Listens in to client meetings to develop a deeper understanding of the client's business, management team, and past and future performance"
+   ],
+   "match": "mid",
+   "why": [
+    "投资 / 组合 方向",
+    "初级职称"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "varies",
+   "spq": "Please refer to the job description, as sponsorship availability may vary by role.",
+   "sps": "company",
+   "note": "",
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "bofa-26046549": {
+   "key": "bofa-26046549",
+   "co": "bofa",
+   "title": "Commercial Credit Underwriter - Business Banking Commercial Credit",
+   "dept": "Enterprise Credit",
+   "loc": "Seattle, WA",
+   "place": "Seattle, WA",
+   "posted": "2026-12-18",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26046549/commercial-credit-underwriter-business-banking-commercial-credit-multiple-locations",
+   "cat": "投资 / 组合",
+   "type": "full",
+   "exp": "3–10 年经验",
+   "pay": "$72,000 - $150,000",
+   "duties": [
+    "Manages a portfolio of clients supporting underwriting and/or monitoring requirements with limited to moderate complexity",
+    "Independently works with Relationship Management, and Risk teammates to understand structuring needs and requirements",
+    "Delivers financial modeling, loan structure, industry, economic, and other analyses to team members to support the loan decision-making process"
+   ],
+   "match": "low",
+   "why": [
+    "投资 / 组合 方向",
+    "经验要求 3 年起，略高"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "varies",
+   "spq": "Please refer to the job description, as sponsorship availability may vary by role.",
+   "sps": "company",
+   "note": "",
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "bofa-26046543": {
+   "key": "bofa-26046543",
+   "co": "bofa",
+   "title": "Commercial Credit Underwriter - Global Commercial Banking Credit",
+   "dept": "Enterprise Credit",
+   "loc": "Chicago, IL",
+   "place": "Chicago, IL",
+   "posted": "2026-12-18",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26046543/commercial-credit-underwriter-global-commercial-banking-credit-multiple-locations",
+   "cat": "投资 / 组合",
+   "type": "full",
+   "exp": "3–10 年经验",
+   "pay": "$88,000 - $187,500",
+   "duties": [
+    "Manages a portfolio of clients supporting underwriting and/or monitoring requirements with limited to moderate complexity",
+    "Independently works with Relationship Management, and Risk teammates to understand structuring needs and requirements",
+    "Delivers financial modeling, loan structure, industry, economic, and other analyses to team members to support the loan decision-making process"
+   ],
+   "match": "low",
+   "why": [
+    "投资 / 组合 方向",
+    "经验要求 3 年起，略高"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "varies",
+   "spq": "Please refer to the job description, as sponsorship availability may vary by role.",
+   "sps": "company",
+   "note": "",
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "bofa-26045345": {
+   "key": "bofa-26045345",
+   "co": "bofa",
+   "title": "Markets Support Analyst",
+   "dept": "Global Operations",
+   "loc": "Charlotte, NC",
+   "place": "Charlotte, NC",
+   "posted": "2026-12-18",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26045345/markets-support-analyst-charlotte-north-carolina-united-states",
+   "cat": "Markets / 结构化",
+   "type": "full",
+   "exp": "1 年经验",
+   "pay": "",
+   "duties": [
+    "Performs set-up and maintenance of core data across client, account, instrument, and agreement data, and oversees data quality within key data platforms",
+    "Ensures transactions are completed in an accurate and timely manner",
+    "Provides operational support for one or more activities within the lifecycle of a trade, including trade processing, trade settlement, accounting and reconciliation, lifecycle events, and collateral management"
+   ],
+   "match": "high",
+   "why": [
+    "Markets / 结构化 方向",
+    "初级职称",
+    "经验要求 1 年起"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "varies",
+   "spq": "Please refer to the job description, as sponsorship availability may vary by role.",
+   "sps": "company",
+   "note": "",
+   "first": "2026-12-19",
+   "last": "2026-12-19",
    "open": true,
    "reopened": "",
    "verified": true
