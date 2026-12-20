@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T13:59-05:00",
- "day": "2026-12-19",
+ "updated": "2026-12-20T10:05-05:00",
+ "day": "2026-12-20",
  "started": "2026-12-17",
  "companies": [
   {
@@ -263,8 +263,8 @@
    "src": "https://careers.bankofamerica.com/en-us/students/application-process",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-19",
-   "scanned": 1801
+   "checked": "2026-12-20",
+   "scanned": 1800
   },
   {
    "id": "citi",
