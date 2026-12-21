@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:05-05:00",
+ "updated": "2026-12-21T17:18-05:00",
  "day": "2026-12-21",
  "started": "2026-12-17",
  "companies": [
@@ -23,8 +23,8 @@
    "quote": "Visa & Immigration Support（列在员工福利中，没有说明是否适用于美国岗位）",
    "src": "https://www.xtxmarkets.com/careers/",
    "asks": false,
-   "checked": "2026-12-20",
-   "scanned": 8
+   "checked": "2026-12-21",
+   "scanned": 9
   },
   {
    "id": "citadel",
@@ -35,7 +35,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "citsec",
@@ -46,7 +46,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "point72",
@@ -57,8 +57,8 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-20",
-   "scanned": 200
+   "checked": "2026-12-21",
+   "scanned": 197
   },
   {
    "id": "bam",
@@ -81,8 +81,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-20",
-   "scanned": 35
+   "error": "CalledProcessError: curl: (22) The requested URL returned error: 429"
   },
   {
    "id": "twosigma",
@@ -93,7 +92,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "janestreet",
@@ -104,7 +103,7 @@
    "quote": "This changes from office to office, and depending on the role.",
    "src": "https://www.janestreet.com/join-jane-street/interviewing/",
    "asks": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "scanned": 214
   },
   {
@@ -116,8 +115,8 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-20",
-   "scanned": 81
+   "checked": "2026-12-21",
+   "scanned": 80
   },
   {
    "id": "deshaw",
@@ -128,7 +127,7 @@
    "quote": "Yes, if we hire someone requiring work authorization, we will work with that person to apply for such authorization.",
    "src": "https://www.deshaw.com/careers/faq",
    "asks": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "scanned": 99
   },
   {
@@ -140,8 +139,8 @@
    "quote": "各岗位公告分别注明：有的支持美国移民担保，有的不担保",
    "src": "https://www.optiver.com/join-us/jobs/",
    "asks": false,
-   "checked": "2026-12-20",
-   "scanned": 131
+   "checked": "2026-12-21",
+   "scanned": 130
   },
   {
    "id": "imc",
@@ -152,8 +151,8 @@
    "quote": "部分岗位公告注明 immigration sponsorship is not offered for this specific opening，其余未说明",
    "src": "https://www.imc.com/us/careers",
    "asks": false,
-   "checked": "2026-12-20",
-   "scanned": 135
+   "checked": "2026-12-21",
+   "scanned": 141
   },
   {
    "id": "aqr",
@@ -164,7 +163,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "scanned": 48
   },
   {
@@ -176,7 +175,7 @@
    "quote": "We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate.（Fellows 项目不提供）",
    "src": "https://www.anthropic.com/careers/jobs",
    "asks": false,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "scanned": 725
   },
   {
@@ -199,8 +198,8 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-20",
-   "scanned": 17
+   "checked": "2026-12-21",
+   "scanned": 18
   },
   {
    "id": "drw",
@@ -211,8 +210,8 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-20",
-   "scanned": 144
+   "checked": "2026-12-21",
+   "scanned": 143
   },
   {
    "id": "gs",
@@ -224,7 +223,7 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "scanned": 914
   },
   {
@@ -237,8 +236,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-20",
-   "scanned": 740
+   "checked": "2026-12-21",
+   "scanned": 734
   },
   {
    "id": "jpm",
@@ -250,8 +249,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-20",
-   "scanned": 6222
+   "checked": "2026-12-21",
+   "scanned": 6223
   },
   {
    "id": "bofa",
@@ -276,8 +275,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-20",
-   "scanned": 2946
+   "checked": "2026-12-21",
+   "scanned": 2919
   },
   {
    "id": "barclays",
@@ -313,8 +312,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-20",
-   "scanned": 589
+   "checked": "2026-12-21",
+   "scanned": 570
   }
  ]
 }
