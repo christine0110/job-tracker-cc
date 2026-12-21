@@ -57,7 +57,7 @@ table{border-collapse:collapse;width:100%;margin-top:18px;font-size:15px}th,td{t
 <div class="nums"><div><span class="n" id="n1">–</span>高匹配未投</div><div><span class="n" id="n2">–</span><span id="n2l">近 7 天新开放</span></div><div><span class="n" id="n3">–</span>可投岗位</div></div></div></header>
 <div class="flow"><div class="in" id="flow"></div></div>
 <nav class="tabs in" id="pages" aria-label="页面"><button data-p="new" aria-pressed="true">新增岗位 <span id="tnew"></span></button><button data-p="all" aria-pressed="false">总表 <span id="tall"></span></button></nav>
-<section class="in" id="newsec"><h2 id="newh">新开放的岗位</h2><p class="sub" id="newp"></p><div id="newlist"></div></section>
+<section class="in" id="newsec"><h2 id="newh">新开放的岗位</h2><p class="sub" id="newp"></p><div class="sides" id="nsides" role="group" aria-label="公司类型"><button data-ns="buy" aria-pressed="true">Buy side <span id="nbuy"></span></button><button data-ns="bank" aria-pressed="false">Banks <span id="nbank"></span></button></div><div id="newlist"></div></section>
 <div id="allpage" hidden><div class="in" style="padding-top:26px"><h2>全部开放岗位</h2><div class="sides" id="sides" role="group" aria-label="公司类型"><button data-s="buy" aria-pressed="true">Buy side <span id="tbuy"></span></button><button data-s="bank" aria-pressed="false">Banks <span id="tbank"></span></button></div></div>
 <main class="in">
 <nav id="cos" aria-label="按公司筛选"></nav>
@@ -83,7 +83,7 @@ const SP={yes:'提供 sponsor（公告写明）',policy:'岗位未写明，公�
 const LS='job-tracker-v1',mem={rows:[],apps:{}};try{Object.assign(mem,JSON.parse(localStorage.getItem(LS)||'{}'))}catch(e){}
 const subs=[],persist=()=>localStorage.setItem(LS,JSON.stringify(mem)),docs=n=>n==='apps'?Object.entries(mem.apps).map(([id,d])=>({id,data:()=>d})):[{id:'list',data:()=>({rows:mem.rows})}],emit=()=>subs.forEach(([n,f])=>f({docs:docs(n)}));
 const localDb={collection:n=>({onSnapshot:f=>{subs.push([n,f]);setTimeout(()=>f({docs:docs(n)}),0)}}),doc:p=>({set:async d=>{mem.apps[p.slice(5)]=d;persist()}})};
-let J=[],M={companies:[]},C={},db=null,app={},applied=[],co='',lim=40,page='new',side='buy';const sideOf=j=>C[j.co].bank?'bank':'buy';
+let J=[],M={companies:[]},C={},db=null,app={},applied=[],co='',lim=40,page='new',side='buy',nside='buy';const sideOf=j=>C[j.co].bank?'bank':'buy';
 const STOP=new Set('us usa the of for and a in amp united states 2026 2027 summer'.split(' ')),canon=s=>[...new Set(s.toLowerCase().replace(/operations/g,'operation').replace(/internship/g,'intern').match(/[a-z0-9]+/g)||[])].filter(w=>!STOP.has(w)).sort().join(' ');
 const hits=(j,f)=>applied.filter(a=>a.co===j.co&&(a[f]||[]).some(t=>canon(t)===canon(j.title))),prev=j=>j._p??(j._p=(()=>{const h=hits(j,'m');if(!h.length)return hits(j,'maybe').length?'maybe':'';return j.first>M.started&&j.posted>h.map(a=>a.date).sort().pop()?'newer':'yes'})());
 const status=j=>app[j.key]?.status||(prev(j)==='yes'?'已投':''),done=j=>!['','想投'].includes(status(j));
@@ -106,7 +106,9 @@ function draw(){const so=$('sort').value,dt=(a,b)=>(b.posted||'').localeCompare(
  $('cos').innerHTML=`<button data-c="" aria-pressed="${!co}"><b>${side==='bank'?'全部 Banks':'全部 Buy side'}</b><span>${tot}</span></button>`+M.companies.filter(c=>!!c.bank===(side==='bank')).map(c=>`<button data-c="${c.id}" aria-pressed="${co===c.id}"><b>${esc(c.name)}</b><span>${n[c.id]||0}</span>${dn[c.id]?`<small>另有 ${dn[c.id]} 个已投，已隐藏</small>`:''}</button>`).join('');
  $('copick').innerHTML='<option value="">公司：全部</option>'+M.companies.filter(c=>!!c.bank===(side==='bank')).map(c=>`<option value="${c.id}"${co===c.id?' selected':''}>${esc(c.name)}（${n[c.id]||0}）</option>`).join('')}
 function drawNew(){const L=J.filter(j=>base(j)&&fresh(j)).sort((a,b)=>isNew(b)-isNew(a)||since(b).localeCompare(since(a))||rank[a.match]-rank[b.match]),t=L.filter(isNew).length;
- $('newh').textContent=t?`今天新开放 ${t} 个岗位`:'近 7 天新开放的岗位';$('newp').textContent=t?'今天新增的在最前，下面是最近 7 天的其他新岗位。已投过的不显示。':'最近一次更新没有发现新增岗位。已投过的不显示。';$('tnew').textContent=L.length;$('newlist').innerHTML=[['buy','Buy side'],['bank','Banks']].map(([s,n])=>{const g=L.filter(j=>sideOf(j)===s);return g.length?`<h3 class="grp">${n} ${g.length}</h3>`+g.map(j=>row(j,'n')).join(''):''}).join('')||'<p>最近 7 天没有新岗位。</p>'}
+ $('newh').textContent=t?`今天新开放 ${t} 个岗位`:'近 7 天新开放的岗位';$('newp').textContent=t?'今天新增的在最上面，下面是最近 7 天的其他新岗位。已投过的不显示。':'最近一次更新没有发现新增岗位。已投过的不显示。';$('tnew').textContent=L.length;$('nbuy').textContent=L.filter(j=>sideOf(j)==='buy').length;$('nbank').textContent=L.filter(j=>sideOf(j)==='bank').length;
+ const S=L.filter(j=>sideOf(j)===nside),a=S.filter(isNew),b=S.filter(j=>!isNew(j)),part=(n,g)=>g.length?`<h3 class="grp">${n} ${g.length}</h3>`+g.map(j=>row(j,'n')).join(''):'';
+ $('newlist').innerHTML=S.length?(part('今天新增',a)||'<h3 class="grp">今天新增 0</h3>')+part('最近 7 天的其他新岗位',b):'<p>最近 7 天没有新岗位。</p>'}
 function top(){J.forEach(j=>delete j._p);drawNew();const B=J.filter(base);$('n1').textContent=B.filter(j=>j.match==='high').length;const nw=J.filter(j=>base(j)&&isNew(j)).length;
  $('n2').textContent=M.day>M.started?nw:B.filter(fresh).length;$('n2l').textContent=M.day>M.started?'今天新增':'近 7 天新开放';$('n3').textContent=$('tall').textContent=B.length;$('tbank').textContent=B.filter(j=>sideOf(j)==='bank').length;$('tbuy').textContent=B.filter(j=>sideOf(j)==='buy').length;
  const bad=M.companies.filter(c=>c.error).map(c=>c.name);$('upd').textContent=`每天上午 10 点左右更新，上次更新 ${M.updated.slice(0,16).replace('T',' ')}${bad.length?'。今天读取失败，沿用旧数据：'+bad.join('、'):''}${M.companies.some(c=>c.partial)?'。以下来源今天没有读全：'+M.companies.filter(c=>c.partial).map(c=>c.name+'（'+c.partial.join('、')+'）').join('、'):''}`;
@@ -114,14 +116,14 @@ function top(){J.forEach(j=>delete j._p);drawNew();const B=J.filter(base);$('n1'
 }
 function drawApplied(){$('apmsg').textContent=db?applied.length?`共 ${applied.length} 条。追踪范围内对得上的岗位已从列表隐藏。`:'还没有导入投递记录。导入后，投过的岗位会自动隐藏。':'登录 claude.ai 打开本页才能读取投递记录和保存进度。';
  $('ap').innerHTML=[...applied].sort((a,b)=>b.date.localeCompare(a.date)).map(a=>`<li>${esc(a.date+' '+(C[a.co]?.name||a.name)+'：'+a.title)}</li>`).join('')}
-const go=()=>{$('newsec').hidden=page!=='new';$('allpage').hidden=page!=='all';document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===page));document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===side))};
+const go=()=>{$('newsec').hidden=page!=='new';$('allpage').hidden=page!=='all';document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===page));document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===side));document.querySelectorAll('[data-ns]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ns===nside))};
 const F=['q','sp','cat','type','area','sort','st','hideno','week','low','sen','closed','done'],val=e=>e.type==='checkbox'?e.checked:e.value;
-const hot=self.claude?.hot,snap=()=>({co,page,side,f:F.map(i=>val($(i)))});
+const hot=self.claude?.hot,snap=()=>({co,page,side,nside,f:F.map(i=>val($(i)))});
 async function start(d){d=d||{};
  try{const [m,j]=await Promise.all(['meta.json','jobs.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw r.status;return r.json()})));M=m;const tw={};J=j.filter(x=>{if(!x.open)return true;const k=x.co+'|'+x.title+'|'+x.place,t=tw[k];if(!t){tw[k]=x;x.twins=[];return true}t.twins.push(x);return false})}catch(e){$('upd').textContent='职位数据没有读取成功，请刷新页面。';return}
  M.companies.forEach(c=>C[c.id]=c);$('cat').innerHTML+=[...new Set(J.map(j=>j.cat))].sort().map(c=>`<option>${esc(c)}</option>`).join('');
  if(d.f){co=d.co||'';F.forEach((i,k)=>{const e=$(i);e.type==='checkbox'?e.checked=d.f[k]:e.value=d.f[k]})}
- page=d.page||'new';side=d.side||'buy';go();$('pages').addEventListener('click',e=>{const b=e.target.closest('button');if(b){page=b.dataset.p;go()}});$('sides').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.s!==side){side=b.dataset.s;co='';lim=40;go();draw()}});
+ page=d.page||'new';side=d.side||'buy';nside=d.nside||'buy';go();$('nsides').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.ns!==nside){nside=b.dataset.ns;go();drawNew()}});$('pages').addEventListener('click',e=>{const b=e.target.closest('button');if(b){page=b.dataset.p;go()}});$('sides').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.s!==side){side=b.dataset.s;co='';lim=40;go();draw()}});
  let shown=false;const show=()=>{shown=true;top();draw()};$('count').textContent='正在核对投递记录…';const wait=setTimeout(show,9000);
  F.forEach(i=>$(i).addEventListener('input',()=>{lim=40;draw()}));
  $('cos').addEventListener('click',e=>{const b=e.target.closest('button');if(b){co=b.dataset.c;lim=40;draw()}});$('copick').addEventListener('change',e=>{co=e.target.value;lim=40;draw()});
