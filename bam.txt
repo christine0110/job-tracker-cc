@@ -1,33 +1,49 @@
-# captured 2026-12-18 from https://bambusdev.my.site.com/s/  (title | req | location | posted)
-Data Scientist - Systematic (Summer Internship) | REQ8883 | New York | Posted 2 Days Ago
-Associate, Futures Operations | REQ8867 | 2 Locations | Posted 8 Days Ago
-Associate Portfolio Manager - Index Rebal | REQ8862 | New York | Posted 8 Days Ago
-Risk Engineer | REQ7792 | New York | Posted 10 Days Ago
-Senior Associate, Treasury COO Team | REQ8769 | New York | Posted 11 Days Ago
-Applied AI Engineer / Data Scientist - Austin | REQ8844 | Austin | Posted 14 Days Ago
-Senior Associate, Data Sourcing & Strategy - Equities | REQ8599 | New York | Posted 15 Days Ago
-Quantitative Researcher - Systematic, Multi-Asset Arbitrage (Summer Internship) | REQ8461 | New York | Posted 17 Days Ago
-Quantitative Researcher - Systematic Strategies (Summer Internship - PhD) | REQ8460 | New York | Posted 17 Days Ago
-Data Analyst, L/S Equities - Miami | REQ8831 | Miami | Posted 21 Days Ago
-Credit Trading Assistant - Multi Asset Arbitrage | REQ8826 | New York | Posted 24 Days Ago
-Associate, Back Office | REQ8824 | 2 Locations | Posted 24 Days Ago
-Trading Operations Engineer | REQ8820 | New York | Posted 25 Days Ago
-Associate, Asset Servicing | REQ8800 | 2 Locations | Posted 29 Days Ago
-Data Analyst, L/S Equities | REQ8771 | New York | Posted 36 Days Ago
-Data Scientist | REQ8738 | 2 Locations | Posted 36 Days Ago
-Catalyst Equities Associate Summer Intern Program (Summer 2028 Internship) | REQ8715 | New York | Posted 37 Days Ago
-AI Engineer, Multi-Asset Arbitrage | REQ8777 | 2 Locations | Posted 43 Days Ago
-Data Scientist, Enterprise Data Technology | REQ8727 | 3 Locations | Posted 57 Days Ago
-Corporate Business Operations (Summer Internship) | REQ8725 | 2 Locations | Posted 57 Days Ago
-Applied AI Engineer (Summer Internship) | REQ8693 | New York | Posted 66 Days Ago
-Macro AI Engineer | REQ7949 | New York | Posted 93 Days Ago
-Quantitative Researcher – Multi-Asset Arbitrage | REQ8089 | 2 Locations | Posted 93 Days Ago
-Equity Volatility Quantitative Researcher | REQ6905 | 2 Locations | Posted 93 Days Ago
-Quant Researcher, Commodities | REQ8180 | 2 Locations | Posted 93 Days Ago
-Associate Director, Corporate Strategy | REQ8203 | New York | Posted 108 Days Ago
-Credit Analyst – Investment Grade | REQ8545 | New York | Posted 109 Days Ago
-Applied AI Scientist – AI Fellowship Program | REQ8519 | New York | Posted 116 Days Ago
-Fundamental L/S Analyst - Equities Investment Teams (Summer Internship) | REQ8475 | 2 Locations | Posted 126 Days Ago
-Quantitative Analyst – Macro Investment Team (Summer Internship) | REQ8453 | New York | Posted 126 Days Ago
-Execution and Trading Services | REQ8268 | 4 Locations | Posted 200 Days Ago
-Index Analyst (Based in the US) | REQ8031 | New York | Posted 245 Days Ago
+# captured 2026-12-21 from https://bambusdev.my.site.com/s/  (title | req | location | posted)
+Quantitative Trader — U.S. Equity Options | REQ8644 | 3 Locations | Posted Today
+Commodities Quantitative Developer | REQ8889 | New York | Posted 4 Days Ago
+Investment Coordinator | REQ8877 | 2 Locations | Posted 4 Days Ago
+Data Scientist - Systematic (Summer Internship) | REQ8883 | New York | Posted 5 Days Ago
+Associate, Futures Operations | REQ8867 | 2 Locations | Posted 11 Days Ago
+Associate Portfolio Manager - Index Rebal | REQ8862 | New York | Posted 11 Days Ago
+Quantitative Developer - Alpha Capture (Summer Internship) | REQ8860 | New York | Posted 11 Days Ago
+Quantitative Developer - Systematic Strategies (Summer Internship) | REQ8625 | San Francisco | Posted 11 Days Ago
+Risk Engineer | REQ7792 | New York | Posted 13 Days Ago
+Senior Associate, Treasury COO Team | REQ8769 | New York | Posted 14 Days Ago
+Applied AI Engineer / Data Scientist - Austin | REQ8844 | Austin | Posted 17 Days Ago
+Senior Associate, Data Sourcing & Strategy - Equities | REQ8599 | New York | Posted 18 Days Ago
+Quantitative Researcher - Systematic Strategies (Summer Internship - PhD) | REQ8460 | New York | Posted 20 Days Ago
+Quantitative Researcher - Systematic, Multi-Asset Arbitrage (Summer Internship) | REQ8461 | New York | Posted 20 Days Ago
+Data Analyst, L/S Equities - Miami | REQ8831 | Miami | Posted 24 Days Ago
+Associate, Back Office | REQ8824 | 2 Locations | Posted 27 Days Ago
+Credit Trading Assistant - Multi Asset Arbitrage | REQ8826 | New York | Posted 27 Days Ago
+Trading Operations Engineer | REQ8820 | New York | Posted 28 Days Ago
+Associate, Asset Servicing | REQ8800 | 2 Locations | Posted 32 Days Ago
+Senior Quantitative Researcher - Multi-Asset Arbitrage | REQ8789 | 2 Locations | Posted 39 Days Ago
+Data Analyst, L/S Equities | REQ8771 | New York | Posted 39 Days Ago
+Data Scientist | REQ8738 | 2 Locations | Posted 39 Days Ago
+Catalyst Equities Associate Summer Intern Program (Summer 2028 Internship) | REQ8715 | New York | Posted 40 Days Ago
+Mid-Level Quant Trader / Researcher / Developer – Merger Arbitrage Pod | REQ8702 | 2 Locations | Posted 41 Days Ago
+AI Engineer, Multi-Asset Arbitrage | REQ8777 | 2 Locations | Posted 46 Days Ago
+Senior Quantitative Developer, Commodities | REQ8776 | 2 Locations | Posted 46 Days Ago
+Senior Quantitative Researcher, PM Engagement - Equities | REQ8049 | New York | Posted 56 Days Ago
+Corporate Business Operations (Summer Internship) | REQ8725 | 2 Locations | Posted 60 Days Ago
+Data Scientist, Enterprise Data Technology | REQ8727 | 3 Locations | Posted 60 Days Ago
+Senior Emerging Markets Risk Manager | REQ7774 | 3 Locations | Posted 68 Days Ago
+Senior Data Scientist - Equities | REQ8450 | New York | Posted 77 Days Ago
+Director, Multi Asset Arbitrage Risk Manager | REQ7989 | New York | Posted 84 Days Ago
+Geopolitical Policy Strategist - Global Affairs (Winter & Summer Internship) | REQ8626 | New York | Posted 89 Days Ago
+Repo Trader | REQ8250 | 3 Locations | Posted 89 Days Ago
+Quantitative Developer - Systematic Research Technology | REQ8621 | New York | Posted 90 Days Ago
+Macro AI Engineer | REQ7949 | New York | Posted 96 Days Ago
+Quant Researcher, Commodities | REQ8180 | 2 Locations | Posted 96 Days Ago
+Quantitative Researcher – Multi-Asset Arbitrage | REQ8089 | 2 Locations | Posted 96 Days Ago
+Equity Volatility Quantitative Researcher | REQ6905 | 2 Locations | Posted 96 Days Ago
+Americas Facilities and Corporate Services Manager | REQ8595 | New York | Posted 98 Days Ago
+Associate Director, Corporate Strategy | REQ8203 | New York | Posted 111 Days Ago
+Credit Analyst – Investment Grade | REQ8545 | New York | Posted 112 Days Ago
+Applied AI Scientist – AI Fellowship Program | REQ8519 | New York | Posted 119 Days Ago
+Fundamental L/S Analyst - Equities Investment Teams (Summer Internship) | REQ8475 | 2 Locations | Posted 129 Days Ago
+Quantitative Analyst – Macro Investment Team (Summer Internship) | REQ8453 | New York | Posted 129 Days Ago
+Director, Corporate Strategy | REQ8410 | New York | Posted 154 Days Ago
+Senior Systematic Risk Manager | REQ8003 | New York | Posted 157 Days Ago
+Execution and Trading Services | REQ8268 | 4 Locations | Posted 203 Days Ago

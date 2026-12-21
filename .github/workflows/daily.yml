@@ -17,14 +17,13 @@ concurrency:
   cancel-in-progress: false
 env:
   TZ: America/New_York
-  MODE: ${{ github.event_name == 'push' && '--pc' || '' }}
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy3.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - name: 确认是纽约时间上午 10 点这一次
         id: gate
@@ -37,8 +36,21 @@ jobs:
         if: steps.gate.outputs.go == 'yes'
         with:
           ref: main
-      - uses: actions/cache@v6
+      - name: 今天是否已经完整更新过
+        id: mode
         if: steps.gate.outputs.go == 'yes'
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          # The computer's upload at 10:05 is on time, GitHub's own schedule is often hours late:
+          # whichever comes first does the full update, a later upload is only merged in.
+          full="$(python3 -c "import json; print(json.load(open('state.json')).get('full', ''))")"
+          args=""; go=yes
+          if [ "$EVENT" = push ]; then args="--all"; [ "$full" = "$(date +%F)" ] && args="--pc"; fi
+          if [ "$EVENT" = schedule ] && [ "$full" = "$(date +%F)" ]; then go=no; fi
+          echo "args=$args" >> "$GITHUB_OUTPUT"; echo "go=$go" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v6
+        if: steps.mode.outputs.go == 'yes'
         with:
           path: |
             banks.json
@@ -46,12 +58,15 @@ jobs:
           key: texts-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: texts-
       - name: 抓取职位
-        if: steps.gate.outputs.go == 'yes'
+        if: steps.mode.outputs.go == 'yes'
+        env:
+          ARGS: ${{ steps.mode.outputs.args }}
         run: |
-          code=0; python3 fetch.py $MODE || code=$?
+          code=0; python3 fetch.py $ARGS || code=$?
           if [ "$code" = 2 ]; then echo "::warning::有公司今天没有读到，保留了上一次的结果"; elif [ "$code" != 0 ]; then exit "$code"; fi
       - name: 保存结果
-        if: steps.gate.outputs.go == 'yes'
+        id: save
+        if: steps.mode.outputs.go == 'yes'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -59,23 +74,37 @@ jobs:
           git diff --cached --quiet || git commit -m "每日更新 $(date +%F)"
           git pull --rebase && git push
       - uses: actions/configure-pages@v6
-        if: steps.gate.outputs.go == 'yes'
+        if: steps.mode.outputs.go == 'yes'
       - uses: actions/upload-pages-artifact@v5
-        if: steps.gate.outputs.go == 'yes'
+        if: steps.mode.outputs.go == 'yes'
         with:
           path: site
+      # GitHub's publishing service sometimes fails for a moment, so it gets three tries
       - id: deploy
         uses: actions/deploy-pages@v5
-        if: steps.gate.outputs.go == 'yes'
+        if: steps.mode.outputs.go == 'yes'
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        uses: actions/deploy-pages@v5
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+      - if: steps.deploy2.outcome == 'failure'
+        run: sleep 180
+      - id: deploy3
+        uses: actions/deploy-pages@v5
+        if: steps.deploy2.outcome == 'failure'
       - name: 通知新岗位
-        if: steps.gate.outputs.go == 'yes'
+        if: ${{ !cancelled() && steps.save.outcome == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           OWNER: ${{ github.repository_owner }}
-          PAGE: ${{ steps.deploy.outputs.page_url }}
+          PAGE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          ARGS: ${{ steps.mode.outputs.args }}
         run: |
-          title="$(python3 notify.py $MODE)"
+          title="$(python3 notify.py $ARGS)"
           if [ -z "$title" ]; then echo "今天没有新岗位"; exit 0; fi
           if gh issue list --state all --limit 30 --json title --jq '.[].title' | grep -qxF "$title"; then echo "已经通知过"; exit 0; fi
           printf '\n打开网页：%s\n' "$PAGE" >> new-roles.md

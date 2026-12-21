@@ -343,6 +343,7 @@ def main():
     sp = ROOT / "state.json"
     state = json.loads(sp.read_text()) if sp.exists() else {"jobs": {}, "started": TODAY.isoformat()}
     old, day = state["jobs"], TODAY.isoformat()
+    for k in [k for k, p in old.items() if cos[p["co"]].get("bank") and banks.BLOCK.search(p["title"])]: del old[k]   # rules became stricter
     pool = ThreadPoolExecutor(6)
     third = pool.submit(thirdparty.collect, get, relevant)
     seeded = set(state.setdefault("seeded", sorted({p["co"] for p in old.values()})))
@@ -381,7 +382,7 @@ def main():
         for k, p in old.items():
             if p["co"] == cid and k not in seen and p.get("open") and not tpfail[cid]: p["open"] = False; p["closed"] = day
         print(f"{cid:11} third-party kept {len(seen)}")
-    store.save(); state["seeded"] = sorted(seeded); finish(state, old, cos, day)
+    store.save(); state["seeded"] = sorted(seeded); state["full"] = day; finish(state, old, cos, day)
     errs = [c["name"] for c in cos.values() if c.get("error")]
     if errs: print("SOURCES FAILED:", ", ".join(errs)); sys.exit(2)
 if __name__ == "__main__": main()

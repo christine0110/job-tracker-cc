@@ -1,15 +1,16 @@
 """Writes new-roles.md for the daily GitHub issue. Prints the issue title, or nothing when there is nothing new."""
-import json, sys
+import datetime as dt, json, sys
 from pathlib import Path
 R = Path(__file__).resolve().parent
 J = json.loads((R/"site/jobs.json").read_text(encoding="utf8")); M = json.loads((R/"site/meta.json").read_text(encoding="utf8"))
 day, C = M["day"], {c["id"]: c for c in M["companies"]}
 SP = dict(yes="提供 sponsor", policy="岗位未写明，公司称支持 sponsor", varies="岗位未写明，公司称视岗位而定", unknown="sponsor 未说明", no="不提供 sponsor", stem="仅为 STEM 学位提供 sponsor")
 XV = dict(multi="，多个来源显示开放", single="，仅一个来源，待核实", conflict="，来源说法不一，待核实")
-new = [j for j in J if j["open"] and not j["senior"] and not j["phd"] and j["match"] != "low" and ((j["first"] == day and day > M["started"]) or j.get("reopened") == day)]
+new = [j for j in J if j["open"] and not j["senior"] and not j["phd"] and j["match"] != "low" and ((j["first"] == day and day > M["started"]) or j.get("reopened") == day)
+       and (not j["posted"] or j["posted"] >= (dt.date.fromisoformat(day) - dt.timedelta(7)).isoformat())]
 pcf = R/"pc.json"; pc = json.loads(pcf.read_text(encoding="utf8"))["companies"] if pcf.exists() else {}
 done = {c for c, d in pc.items() if d["day"] == day}   # these are announced by the run that their upload starts
-new = [j for j in new if (j["co"] in done) == ("--pc" in sys.argv)]
+if "--all" not in sys.argv: new = [j for j in new if (j["co"] in done) == ("--pc" in sys.argv)]
 new.sort(key=lambda j: (j["cat"] != "Fund Flow", j["match"] != "high", j["co"]))
 if new:
     out = ["这里可能包含你已经投过的岗位，网页上会自动隐藏。", ""]
