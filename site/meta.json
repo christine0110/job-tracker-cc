@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:18-05:00",
+ "updated": "2026-12-21T18:32-05:00",
  "day": "2026-12-21",
  "started": "2026-12-17",
  "companies": [
@@ -69,8 +69,8 @@
    "quote": "Do you sponsor work authorization for international intern candidates? Yes.（只针对实习生，全职未说明）",
    "src": "https://www.bamfunds.com/careers/internships",
    "asks": false,
-   "checked": "2026-12-18",
-   "scanned": 32
+   "checked": "2026-12-21",
+   "scanned": 48
   },
   {
    "id": "mlp",
@@ -81,7 +81,8 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "error": "CalledProcessError: curl: (22) The requested URL returned error: 429"
+   "checked": "2026-12-21",
+   "scanned": 34
   },
   {
    "id": "twosigma",
@@ -164,7 +165,7 @@
    "src": "",
    "asks": true,
    "checked": "2026-12-21",
-   "scanned": 48
+   "scanned": 47
   },
   {
    "id": "anthropic",
@@ -176,7 +177,7 @@
    "src": "https://www.anthropic.com/careers/jobs",
    "asks": false,
    "checked": "2026-12-21",
-   "scanned": 725
+   "scanned": 726
   },
   {
    "id": "blk",
@@ -211,7 +212,7 @@
    "src": "",
    "asks": false,
    "checked": "2026-12-21",
-   "scanned": 143
+   "scanned": 142
   },
   {
    "id": "gs",
@@ -237,7 +238,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-21",
-   "scanned": 734
+   "scanned": 731
   },
   {
    "id": "jpm",
@@ -250,7 +251,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-21",
-   "scanned": 6223
+   "scanned": 6236
   },
   {
    "id": "bofa",
