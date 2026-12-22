@@ -1,8 +1,8 @@
 {
  "companies": {
   "bofa": {
-   "day": "2026-12-21",
-   "scanned": 1800,
+   "day": "2026-12-22",
+   "scanned": 1810,
    "jobs": [
     {
      "key": "bofa-26045300",
@@ -36,9 +36,10 @@
      "note": "",
      "first": "2026-12-17",
      "last": "2026-12-21",
-     "open": true,
+     "open": false,
      "reopened": "",
-     "verified": true
+     "verified": true,
+     "closed": "2026-12-22"
     },
     {
      "key": "bofa-26046010",
@@ -70,7 +71,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -108,7 +109,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -144,7 +145,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -180,7 +181,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -215,7 +216,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -251,7 +252,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -287,7 +288,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -323,7 +324,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -359,7 +360,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -395,7 +396,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -431,7 +432,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -467,7 +468,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -504,7 +505,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -538,7 +539,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -574,7 +575,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -610,7 +611,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -647,7 +648,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -721,7 +722,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -757,7 +758,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -793,7 +794,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -830,9 +831,10 @@
      "note": "",
      "first": "2026-12-17",
      "last": "2026-12-21",
-     "open": true,
+     "open": false,
      "reopened": "",
-     "verified": true
+     "verified": true,
+     "closed": "2026-12-22"
     },
     {
      "key": "bofa-26040678",
@@ -865,7 +867,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -901,7 +903,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -937,7 +939,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -973,7 +975,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1009,7 +1011,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1046,7 +1048,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1083,7 +1085,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1153,7 +1155,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1189,7 +1191,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1226,7 +1228,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1263,7 +1265,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1299,9 +1301,10 @@
      "note": "",
      "first": "2026-12-19",
      "last": "2026-12-21",
-     "open": true,
+     "open": false,
      "reopened": "",
-     "verified": true
+     "verified": true,
+     "closed": "2026-12-22"
     },
     {
      "key": "bofa-26046538",
@@ -1333,7 +1336,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-19",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1369,9 +1372,10 @@
      "note": "",
      "first": "2026-12-19",
      "last": "2026-12-21",
-     "open": true,
+     "open": false,
      "reopened": "",
-     "verified": true
+     "verified": true,
+     "closed": "2026-12-22"
     },
     {
      "key": "bofa-26046543",
@@ -1380,7 +1384,7 @@
      "dept": "Enterprise Credit",
      "loc": "Chicago, IL",
      "place": "Chicago, IL",
-     "posted": "2026-12-18",
+     "posted": "2026-12-21",
      "url": "https://careers.bankofamerica.com/en-us/job-detail/26046543/commercial-credit-underwriter-global-commercial-banking-credit-multiple-locations",
      "cat": "投资 / 组合",
      "type": "full",
@@ -1403,7 +1407,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-19",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1439,7 +1443,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-19",
-     "last": "2026-12-21",
+     "last": "2026-12-22",
      "open": true,
      "reopened": "",
      "verified": true
