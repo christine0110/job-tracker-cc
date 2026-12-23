@@ -1,8 +1,8 @@
 {
  "companies": {
   "bofa": {
-   "day": "2026-12-22",
-   "scanned": 1810,
+   "day": "2026-12-23",
+   "scanned": 1789,
    "jobs": [
     {
      "key": "bofa-26045300",
@@ -71,7 +71,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -109,7 +109,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -145,7 +145,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -181,7 +181,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -216,7 +216,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -252,7 +252,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -288,7 +288,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -324,7 +324,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -360,7 +360,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -396,7 +396,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -432,7 +432,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -468,7 +468,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -505,7 +505,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -539,7 +539,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -575,7 +575,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -612,9 +612,10 @@
      "note": "",
      "first": "2026-12-17",
      "last": "2026-12-22",
-     "open": true,
+     "open": false,
      "reopened": "",
-     "verified": true
+     "verified": true,
+     "closed": "2026-12-23"
     },
     {
      "key": "bofa-26018581",
@@ -648,7 +649,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -698,7 +699,7 @@
      "dept": "Global Operations",
      "loc": "Addison, TX",
      "place": "Addison, TX",
-     "posted": "2026-11-16",
+     "posted": "2026-12-22",
      "url": "https://careers.bankofamerica.com/en-us/job-detail/26036939/client-quantitative-analyst-i-multiple-locations",
      "cat": "数据 / 分析",
      "type": "full",
@@ -722,7 +723,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -758,7 +759,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -794,7 +795,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -867,7 +868,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -903,7 +904,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -939,7 +940,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -975,7 +976,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1011,7 +1012,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1048,7 +1049,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1085,7 +1086,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1155,7 +1156,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1191,7 +1192,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1228,7 +1229,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1265,7 +1266,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-17",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1336,7 +1337,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-19",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1407,7 +1408,7 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-19",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
@@ -1443,7 +1444,79 @@
      "sps": "company",
      "note": "",
      "first": "2026-12-19",
-     "last": "2026-12-22",
+     "last": "2026-12-23",
+     "open": true,
+     "reopened": "",
+     "verified": true
+    },
+    {
+     "key": "bofa-26047074",
+     "co": "bofa",
+     "title": "Identity & Access Management (IAM) Authentication, Authorization & AI Governance Analyst",
+     "dept": "Global Technology",
+     "loc": "Denver, CO",
+     "place": "Denver, CO",
+     "posted": "2026-12-23",
+     "url": "https://careers.bankofamerica.com/en-us/job-detail/26047074/identity-access-management-iam-authentication-authorization-ai-governance-analyst-multiple-locations",
+     "cat": "AI / 机器学习",
+     "type": "full",
+     "exp": "3–5 年经验",
+     "pay": "$95,700 - $144,900",
+     "duties": [
+      "Maintain inventories and lifecycle tracking for workforce, service, machine, workload, and AI-agent identities, including ownership and access review records.",
+      "Review authentication, authorization, least privilege, privileged access, and identity lifecycle controls.",
+      "Document governance requirements, approved identity patterns, exceptions, and process changes; partner with policy governance teams to socialize and publish updates to identity and authentication standards."
+     ],
+     "match": "mid",
+     "why": [
+      "AI / 机器学习 方向",
+      "初级职称",
+      "经验要求 3 年起，略高",
+      "用到 Python/SQL"
+     ],
+     "phd": false,
+     "senior": false,
+     "sp": "varies",
+     "spq": "Please refer to the job description, as sponsorship availability may vary by role.",
+     "sps": "company",
+     "note": "",
+     "first": "2026-12-23",
+     "last": "2026-12-23",
+     "open": true,
+     "reopened": "",
+     "verified": true
+    },
+    {
+     "key": "bofa-26046835",
+     "co": "bofa",
+     "title": "QC007 Credit Risk Exec-Corp/Comm",
+     "dept": "Global Risk Management",
+     "loc": "New York, NY",
+     "place": "New York, NY",
+     "posted": "2026-12-22",
+     "url": "https://careers.bankofamerica.com/en-us/job-detail/26046835/qc007-credit-risk-exec-corp-comm-multiple-locations",
+     "cat": "交易运营 / 风险",
+     "type": "full",
+     "exp": "10+ 年经验",
+     "pay": "$155,000 - $257,700",
+     "duties": [
+      "The Credit Risk Executive for Technology will serve as the industry expert and limit owner for this function. It also partners with stakeholders across the enterprise to deliver timely credit decisions.",
+      "Sets or oversees the ongoing management of risk parameters and guardrails for credit risk while ensuring adherence to risk appetite/limits, and actively inspects and/or designs risk scenarios to implement decisions",
+      "Oversees the credit approval process and therefore is accountable for overall portfolio performance and asset quality, including underwriting, structuring and monitoring tasks"
+     ],
+     "match": "low",
+     "why": [
+      "交易运营 / 风险 方向",
+      "经验要求 10 年起，偏高"
+     ],
+     "phd": false,
+     "senior": true,
+     "sp": "varies",
+     "spq": "Please refer to the job description, as sponsorship availability may vary by role.",
+     "sps": "company",
+     "note": "",
+     "first": "2026-12-23",
+     "last": "2026-12-23",
      "open": true,
      "reopened": "",
      "verified": true
