@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T11:32-05:00",
- "day": "2026-12-23",
+ "updated": "2026-12-24T10:05-05:00",
+ "day": "2026-12-24",
  "started": "2026-12-17",
  "companies": [
   {
@@ -23,7 +23,7 @@
    "quote": "Visa & Immigration Support（列在员工福利中，没有说明是否适用于美国岗位）",
    "src": "https://www.xtxmarkets.com/careers/",
    "asks": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "scanned": 9
   },
   {
@@ -35,7 +35,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "id": "citsec",
@@ -46,7 +46,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "id": "point72",
@@ -57,8 +57,8 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-23",
-   "scanned": 195
+   "checked": "2026-12-24",
+   "scanned": 197
   },
   {
    "id": "bam",
@@ -81,7 +81,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "scanned": 35
   },
   {
@@ -93,7 +93,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "id": "janestreet",
@@ -104,8 +104,8 @@
    "quote": "This changes from office to office, and depending on the role.",
    "src": "https://www.janestreet.com/join-jane-street/interviewing/",
    "asks": false,
-   "checked": "2026-12-23",
-   "scanned": 213
+   "checked": "2026-12-24",
+   "scanned": 212
   },
   {
    "id": "hrt",
@@ -116,7 +116,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "scanned": 80
   },
   {
@@ -128,7 +128,7 @@
    "quote": "Yes, if we hire someone requiring work authorization, we will work with that person to apply for such authorization.",
    "src": "https://www.deshaw.com/careers/faq",
    "asks": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "scanned": 99
   },
   {
@@ -140,7 +140,7 @@
    "quote": "各岗位公告分别注明：有的支持美国移民担保，有的不担保",
    "src": "https://www.optiver.com/join-us/jobs/",
    "asks": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "scanned": 131
   },
   {
@@ -152,8 +152,8 @@
    "quote": "部分岗位公告注明 immigration sponsorship is not offered for this specific opening，其余未说明",
    "src": "https://www.imc.com/us/careers",
    "asks": false,
-   "checked": "2026-12-23",
-   "scanned": 140
+   "checked": "2026-12-24",
+   "scanned": 141
   },
   {
    "id": "aqr",
@@ -164,7 +164,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "scanned": 43
   },
   {
@@ -176,8 +176,8 @@
    "quote": "We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate.（Fellows 项目不提供）",
    "src": "https://www.anthropic.com/careers/jobs",
    "asks": false,
-   "checked": "2026-12-23",
-   "scanned": 737
+   "checked": "2026-12-24",
+   "scanned": 736
   },
   {
    "id": "blk",
@@ -199,8 +199,8 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-23",
-   "scanned": 17
+   "checked": "2026-12-24",
+   "scanned": 19
   },
   {
    "id": "drw",
@@ -211,7 +211,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "scanned": 138
   },
   {
@@ -224,8 +224,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-23",
-   "scanned": 922
+   "checked": "2026-12-24",
+   "scanned": 928
   },
   {
    "id": "ms",
@@ -237,7 +237,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "error": "CalledProcessError: curl: (22) The requested URL returned error: 429"
+   "checked": "2026-12-24",
+   "scanned": 736
   },
   {
    "id": "jpm",
@@ -249,8 +250,11 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-23",
-   "scanned": 6318
+   "checked": "2026-12-24",
+   "partial": [
+    "官网职位系统暂时打不开，这里只有 Simplify 收录的部分岗位"
+   ],
+   "scanned": 7
   },
   {
    "id": "bofa",
@@ -262,8 +266,8 @@
    "src": "https://careers.bankofamerica.com/en-us/students/application-process",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-23",
-   "scanned": 1789
+   "checked": "2026-12-24",
+   "scanned": 1782
   },
   {
    "id": "citi",
@@ -275,8 +279,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-23",
-   "scanned": 2891
+   "checked": "2026-12-24",
+   "scanned": 2869
   },
   {
    "id": "barclays",
@@ -312,8 +316,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-23",
-   "scanned": 608
+   "checked": "2026-12-24",
+   "scanned": 601
   }
  ]
 }
