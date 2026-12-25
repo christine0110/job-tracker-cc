@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T10:05-05:00",
- "day": "2026-12-24",
+ "updated": "2026-12-25T15:16-05:00",
+ "day": "2026-12-25",
  "started": "2026-12-17",
  "companies": [
   {
@@ -23,7 +23,7 @@
    "quote": "Visa & Immigration Support（列在员工福利中，没有说明是否适用于美国岗位）",
    "src": "https://www.xtxmarkets.com/careers/",
    "asks": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 9
   },
   {
@@ -35,7 +35,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "id": "citsec",
@@ -46,7 +46,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "id": "point72",
@@ -57,8 +57,8 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-24",
-   "scanned": 197
+   "checked": "2026-12-25",
+   "scanned": 202
   },
   {
    "id": "bam",
@@ -70,6 +70,9 @@
    "src": "https://www.bamfunds.com/careers/internships",
    "asks": false,
    "checked": "2026-12-21",
+   "partial": [
+    "官网有人机验证，列表停在 2026-12-21"
+   ],
    "scanned": 48
   },
   {
@@ -81,8 +84,8 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-24",
-   "scanned": 35
+   "checked": "2026-12-25",
+   "scanned": 36
   },
   {
    "id": "twosigma",
@@ -93,7 +96,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "id": "janestreet",
@@ -104,7 +107,7 @@
    "quote": "This changes from office to office, and depending on the role.",
    "src": "https://www.janestreet.com/join-jane-street/interviewing/",
    "asks": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 212
   },
   {
@@ -116,7 +119,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 80
   },
   {
@@ -128,7 +131,7 @@
    "quote": "Yes, if we hire someone requiring work authorization, we will work with that person to apply for such authorization.",
    "src": "https://www.deshaw.com/careers/faq",
    "asks": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 99
   },
   {
@@ -140,7 +143,7 @@
    "quote": "各岗位公告分别注明：有的支持美国移民担保，有的不担保",
    "src": "https://www.optiver.com/join-us/jobs/",
    "asks": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 131
   },
   {
@@ -152,7 +155,7 @@
    "quote": "部分岗位公告注明 immigration sponsorship is not offered for this specific opening，其余未说明",
    "src": "https://www.imc.com/us/careers",
    "asks": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 141
   },
   {
@@ -164,8 +167,8 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-24",
-   "scanned": 43
+   "checked": "2026-12-25",
+   "scanned": 42
   },
   {
    "id": "anthropic",
@@ -176,7 +179,7 @@
    "quote": "We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate.（Fellows 项目不提供）",
    "src": "https://www.anthropic.com/careers/jobs",
    "asks": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 736
   },
   {
@@ -199,7 +202,7 @@
    "quote": "",
    "src": "",
    "asks": true,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 19
   },
   {
@@ -211,7 +214,7 @@
    "quote": "",
    "src": "",
    "asks": false,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "scanned": 138
   },
   {
@@ -224,8 +227,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-24",
-   "scanned": 928
+   "checked": "2026-12-25",
+   "scanned": 922
   },
   {
    "id": "ms",
@@ -237,8 +240,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-24",
-   "scanned": 736
+   "checked": "2026-12-25",
+   "scanned": 729
   },
   {
    "id": "jpm",
@@ -250,7 +253,7 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "partial": [
     "官网职位系统暂时打不开，这里只有 Simplify 收录的部分岗位"
    ],
@@ -279,8 +282,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-24",
-   "scanned": 2869
+   "checked": "2026-12-25",
+   "scanned": 2831
   },
   {
    "id": "barclays",
@@ -316,8 +319,8 @@
    "src": "",
    "asks": false,
    "bank": true,
-   "checked": "2026-12-24",
-   "scanned": 601
+   "checked": "2026-12-25",
+   "scanned": 599
   }
  ]
 }
