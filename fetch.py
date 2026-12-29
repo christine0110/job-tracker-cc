@@ -107,6 +107,7 @@ SOURCES = dict(blackstone=blackstone, xtx=lambda: greenhouse("xtxmarketstechnolo
 # --- rules -----------------------------------------------------------------------------
 CATS = [
  ("Fund Flow", R(r"fund[- ]?flows?\b")),
+ ("Portfolio / 估值", R(r"^(?!.*(product|lounge|lending) portfolio)(?!.*\bportfolio management associate\s*$)(?!.*(deal|platform) pricing)(?!.*pricing platform).*(portfolio (finance|financing|construct|implement|analytic|optimi|solution|strateg|research|specialist|associate|analyst|management|pricing|valuation)|\bvaluations?\b|\bpricing|private equity valuation|financial evaluation)")),
  ("Treasury / 融资", R(r"treasur|liquidity|financing|portfolio finance|fund finance|central funding|financial resource|capital management|\brepo\b|collateral|margin|securities lending")),
  ("数据 / 分析", R(r"data associate|data (strateg|sourc|analy|scien|specialist|insight|research|curation)|alternative data|research data|market intelligence|sector analyst|analytics|quantitative (business )?analyst|quantitative strategist|business intelligence|proprietary research|MI-Data")),
  ("交易运营 / 风险", R(r"trad(e|ing) (support|operations|analyst|desk|assistant|services)|product control|middle office|mid office|back office|post-?trade|operations (analyst|specialist|associate|engineer)|risk (analyst|specialist|associate|engineer|modeler|manager)|\b(market|credit|portfolio) risk|investment services|clearing|settlement|futures operations|asset servicing|\bvaluation")),
@@ -121,7 +122,7 @@ CATS = [
 BLOCK = R(r"discovery operations|human resources|all positions in|software|developer|counsel|legal|\btax\b|compliance|recruit|\bHR\b|talent|administrative|network|security|hardware|fpga|asic|facilit|payroll|account executive|enforcement|immigration|data cent(er|re)|compiler|linux|windows|desktop|storage|kubernetes|sourcing lead|procurement|architect|privacy|travel|audit|surveillance|educator|instructor|teaching|interest form|connect with us|chess|marketing|communications|event|workplace|IT operations|infrastructure engineer|outcomes manager|geopolit|content associate|talent")
 ENG = R(r"\bengineer(ing)?\b")
 ENG_OK = R(r"\bAI\b|machine learning|research engineer|risk engineer|analytics engineer|trading operations engineer")
-SENIOR = R(r"\bsenior\b|\bsr\b|\bstaff\b|principal|director|\bhead\b|\blead\b|managing|experienced|portfolio manager|\bVP\b|\bAVP\b|risk manager|chief|delivery manager|engineering manager")
+SENIOR = R(r"\bsenior\b|\bsr\b|\bstaff\b|principal|director|\bhead\b|\blead\b|managing|experienced|portfolio manager|\bVP\b|\bAVP\b|risk manager|chief(?! investment office)|delivery manager|engineering manager")
 VP, VP_OK = R(r"vice president"), R(r"(analyst|associate)\s*/\s*vice president")
 EARLY = R(r"analyst|junior|graduate|intern\b|internship|early career|campus|associate|fellow|academy|discovery|launchpad|emerging talent|20(27|28)")
 INTERN = R(r"\bintern\b|internship|summer (analyst|associate)|off-?cycle|futurefocus|quantfocus|launchpad|aqr discovery|fellowship|fellows\b")
@@ -141,10 +142,14 @@ def relevant(t):
 
 NUM = {"zero":0,"one":1,"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"ten":10}
 EXP = R(r"(?<!over )(?<!past )\b(\d{1,2}|zero|one|two|three|four|five|six|seven|eight|ten)\s*(\+|or more|plus)?\s*(?:(?:-|–|—|to)\s*(\d{1,2}|one|two|three|four|five|six|seven|eight|ten)\s*\+?)?\s*(?:\+\s*)?years?")
+_N = r"(\d{1,2}|zero|one|two|three|four|five|six|seven|eight|ten)"
+SPREAD = [R(r"\bbetween\s+" + _N + r"\s*(?:years?\s*)?(?:and|to|-|–|—)\s*" + _N + r"(?=\s*\+?\s*years?)"),   # between 1 and 5 years
+          R(r"\b" + _N + r"\s*years?\s*(?:to|-|–|—)\s*" + _N + r"(?=\s*\+?\s*years?)")]                      # 1 year to 5 years
 def years(t):
     """Highest explicit minimum -> (years, label, only_preferred). Reads line by line so firm history never counts."""
     best = None
     for line in t.split("\n"):
+        for r in SPREAD: line = r.sub(r"\1-\2", line)   # one range, not just its upper number
         for s in re.split(r"(?<=[a-z)]\.)\s+(?=[A-Z])|;\s+", line):
             for m in EXP.finditer(s):
                 near = s[max(0, m.start()-90):m.end()+110]
@@ -266,7 +271,7 @@ def duties(h):
         if re.search(r"you will|seek|responsib|looking for", s, re.I) and len(s) > 40: return [re.sub(r"\s+", " ", s)[:300]]
     return []
 
-BASE = {"Fund Flow": 9, "Markets / 结构化": 3, "数据 / 分析": 3, "Treasury / 融资": 3, "交易运营 / 风险": 3, "投资 / 组合": 2, "产品 / 战略 / 财务": 2, "量化 / 交易": 1, "AI / 机器学习": 1, "BD / 客户": 2}
+BASE = {"Fund Flow": 9, "Portfolio / 估值": 3, "Markets / 结构化": 3, "数据 / 分析": 3, "Treasury / 融资": 3, "交易运营 / 风险": 3, "投资 / 组合": 2, "产品 / 战略 / 财务": 2, "量化 / 交易": 1, "AI / 机器学习": 1, "BD / 客户": 2}
 def rate(title, cat, t, yrs):
     s, why = BASE[cat], [cat + " 方向"]
     if R(r"\bsoftware engineer|research scientist").search(title): s -= 1
@@ -324,6 +329,8 @@ def apply_pc(pc, cos, old):
 def finish(state, old, cos, day):
     cutoff = (TODAY - dt.timedelta(30)).isoformat()
     for k in [k for k, p in old.items() if not p["open"] and p["closed"] < cutoff]: del old[k]
+    for p in old.values():   # rows a source could not refresh today
+        if category(p["title"]) == "Portfolio / 估值": p["cat"] = "Portfolio / 估值"
     for p in old.values():   # rows closed before these fields existed
         if "place" not in p: ps = places(p["loc"]); p.update(loc="; ".join(ps), place=brief(ps), exp=p["exp"] + "经验" if p["exp"] else "公告未写年限")
     state["jobs"] = old; (ROOT / "state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1))
