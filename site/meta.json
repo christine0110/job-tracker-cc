@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:06-05:00",
+ "updated": "2026-12-28T23:21-05:00",
  "day": "2026-12-28",
  "started": "2026-12-17",
  "companies": [
@@ -85,7 +85,7 @@
    "src": "",
    "asks": false,
    "checked": "2026-12-28",
-   "scanned": 36
+   "scanned": 35
   },
   {
    "id": "twosigma",
@@ -120,7 +120,7 @@
    "src": "",
    "asks": true,
    "checked": "2026-12-28",
-   "scanned": 80
+   "scanned": 76
   },
   {
    "id": "deshaw",
@@ -144,7 +144,7 @@
    "src": "https://www.optiver.com/join-us/jobs/",
    "asks": false,
    "checked": "2026-12-28",
-   "scanned": 131
+   "scanned": 130
   },
   {
    "id": "imc",
@@ -156,7 +156,7 @@
    "src": "https://www.imc.com/us/careers",
    "asks": false,
    "checked": "2026-12-28",
-   "scanned": 139
+   "scanned": 140
   },
   {
    "id": "aqr",
@@ -215,7 +215,7 @@
    "src": "",
    "asks": false,
    "checked": "2026-12-28",
-   "scanned": 138
+   "scanned": 137
   },
   {
    "id": "gs",
@@ -228,7 +228,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-28",
-   "scanned": 925
+   "scanned": 924
   },
   {
    "id": "ms",
@@ -241,7 +241,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-28",
-   "scanned": 729
+   "scanned": 725
   },
   {
    "id": "jpm",
@@ -254,7 +254,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-28",
-   "scanned": 6230
+   "scanned": 6223
   },
   {
    "id": "bofa",
@@ -280,7 +280,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-28",
-   "scanned": 2757
+   "scanned": 2760
   },
   {
    "id": "barclays",
@@ -317,7 +317,7 @@
    "asks": false,
    "bank": true,
    "checked": "2026-12-28",
-   "scanned": 576
+   "scanned": 567
   }
  ]
 }

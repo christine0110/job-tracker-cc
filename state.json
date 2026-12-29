@@ -191,7 +191,7 @@
    "place": "New York, NY",
    "posted": "2026-12-07",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXPE-Portfolio-Management---Senior-Associate_42100",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3+ 年经验",
    "pay": "$160,000 - $175,000",
@@ -266,7 +266,7 @@
    "place": "Miami, FL",
    "posted": "2026-12-04",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/Miami/Portfolio-Management---Valuations---Analytics--Associate_43891",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "6+ 年经验",
    "pay": "$135,000 - $200,000",
@@ -302,7 +302,7 @@
    "place": "New Jersey",
    "posted": "2026-12-04",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-Jersey/Private-Equity-Valuations---Analytics--AVP_44613",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "6+ 年经验",
    "pay": "$135,000 - $200,000",
@@ -338,7 +338,7 @@
    "place": "New York, NY",
    "posted": "2026-12-03",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Strategic-Partners-Portfolio-Management---Associate_46614",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3+ 年经验",
    "pay": "$140,000 - $185,000",
@@ -625,7 +625,7 @@
    "place": "New York, NY",
    "posted": "2026-11-04",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "1+ 年经验",
    "pay": "$110,000 - $125,000",
@@ -733,7 +733,7 @@
    "place": "New York, NY",
    "posted": "2026-10-26",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA---Total-Portfolio-Management--Trading-Assistant_45169",
-   "cat": "交易运营 / 风险",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "1 年经验",
    "pay": "$110,000 - $160,000",
@@ -981,7 +981,7 @@
    "place": "New York, NY",
    "posted": "2026-10-15",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Total-Portfolio-Management--Private-Investments_42674-1",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "6+ 年经验",
    "pay": "$185,000 - $200,000",
@@ -1267,7 +1267,7 @@
    "place": "New York, NY",
    "posted": "2026-10-05",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Credit---Insurance---Infrastructure---Asset-Based-Credit--Portfolio-Management--Senior-Associate_45786",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "4+ 年经验",
    "pay": "$150,000 - $215,000",
@@ -1879,7 +1879,7 @@
    "place": "New York, NY",
    "posted": "2026-12-02",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Summer-Associate---Real-Estate-Portfolio-Management--Insights---Reporting-_46577",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "intern",
    "exp": "在读学生，2027 秋–2028 春 毕业",
    "pay": "$160,000 - $160,000",
@@ -2923,7 +2923,7 @@
    "place": "New York, NY",
    "posted": "2026-04-13",
    "url": "https://boards.greenhouse.io/point72/jobs/8468870002?gh_jid=8468870002",
-   "cat": "交易运营 / 风险",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "7+ 年经验",
    "pay": "$240,000-$260,000",
@@ -2934,7 +2934,7 @@
    ],
    "match": "low",
    "why": [
-    "交易运营 / 风险 方向",
+    "Portfolio / 估值 方向",
     "经验要求 7 年起，偏高"
    ],
    "phd": false,
@@ -5095,9 +5095,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "mlp-755959591538": {
    "key": "mlp-755959591538",
@@ -5580,14 +5581,14 @@
    "place": "Miami, FL",
    "posted": "2026-04-22",
    "url": "https://career.mlp.com/careers/job/755955930293?domain=mlp.com",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "2+ 年经验",
    "pay": "",
    "duties": [],
    "match": "high",
    "why": [
-    "数据 / 分析 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 2 年起",
     "用到 Python/SQL"
@@ -5613,7 +5614,7 @@
    "place": "New York, NY",
    "posted": "2026-04-15",
    "url": "https://career.mlp.com/careers/job/755955753377?domain=mlp.com",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "5+ 年经验",
    "pay": "$160,000 to $250,000",
@@ -5622,7 +5623,7 @@
    ],
    "match": "low",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "经验要求 5 年起，偏高",
     "用到 Python/SQL",
     "提到 Economics 背景"
@@ -7164,7 +7165,7 @@
    "place": "New York, NY",
    "posted": "",
    "url": "https://www.deshaw.com/careers/thought-leadership-associate-hedge-fund-portfolio-strategy-5999",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "2–5 年经验",
    "pay": "$135,000 to $185,000",
@@ -7173,9 +7174,9 @@
     "Partner with the Communications, Investor Relations (IR), and research and investment teams to source strategy- and portfolio-level insights, including monthly performance and market color.",
     "Develop and update hedge fund strategy summaries, educational materials, and other evergreen content for IR reference."
    ],
-   "match": "mid",
+   "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 2 年起"
    ],
@@ -9552,7 +9553,7 @@
    "place": "Greenwich, CT",
    "posted": "2026-11-19",
    "url": "https://careers.aqr.com/jobs?gh_jid=8161734&gh_jid=8161734",
-   "cat": "Treasury / 融资",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "应届生，2026/12–2027 春 毕业",
    "pay": "$145,000 to $155,000",
@@ -9563,7 +9564,7 @@
    ],
    "match": "high",
    "why": [
-    "Treasury / 融资 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "校招或实习项目",
     "用到 Python/SQL",
@@ -10063,7 +10064,7 @@
    "place": "Greenwich, CT",
    "posted": "2026-06-16",
    "url": "https://careers.aqr.com/jobs?gh_jid=8003642&gh_jid=8003642",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "7+ 年经验",
    "pay": "$165,000-$185,000",
@@ -10074,7 +10075,7 @@
    ],
    "match": "low",
    "why": [
-    "数据 / 分析 方向",
+    "Portfolio / 估值 方向",
     "经验要求 7 年起，偏高",
     "用到 Python/SQL"
    ],
@@ -17687,9 +17688,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "gs-189926": {
    "key": "gs-189926",
@@ -17804,7 +17806,7 @@
    "place": "New York, NY",
    "posted": "2026-12-09",
    "url": "https://higher.gs.com/roles/190689",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3–5 年经验",
    "pay": "",
@@ -17815,7 +17817,7 @@
    ],
    "match": "mid",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 3 年起，略高"
    ],
@@ -17980,7 +17982,7 @@
    "place": "New York, NY",
    "posted": "2026-12-08",
    "url": "https://higher.gs.com/roles/190687",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3–5 年经验",
    "pay": "",
@@ -17991,7 +17993,7 @@
    ],
    "match": "mid",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 3 年起，略高"
    ],
@@ -18112,9 +18114,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "gs-179496": {
    "key": "gs-179496",
@@ -18947,7 +18950,7 @@
    "place": "Dallas, TX",
    "posted": "2026-11-06",
    "url": "https://higher.gs.com/roles/179120",
-   "cat": "交易运营 / 风险",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3 年经验",
    "pay": "",
@@ -18958,7 +18961,7 @@
    ],
    "match": "mid",
    "why": [
-    "交易运营 / 风险 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 3 年起，略高",
     "提到 Economics 背景"
@@ -19093,7 +19096,7 @@
    "place": "New York, NY",
    "posted": "2026-12-18",
    "url": "https://higher.gs.com/roles/187237",
-   "cat": "交易运营 / 风险",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "2+ 年经验",
    "pay": "",
@@ -19104,7 +19107,7 @@
    ],
    "match": "high",
    "why": [
-    "交易运营 / 风险 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 2 年起"
    ],
@@ -19271,7 +19274,7 @@
    "place": "New York, NY",
    "posted": "2026-10-28",
    "url": "https://higher.gs.com/roles/186424",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "1–2 年经验",
    "pay": "",
@@ -19282,7 +19285,7 @@
    ],
    "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 1 年起",
     "用到 Python/SQL"
@@ -19308,7 +19311,7 @@
    "place": "New York, NY",
    "posted": "2026-10-28",
    "url": "https://higher.gs.com/roles/186423",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "1–2 年经验",
    "pay": "",
@@ -19319,7 +19322,7 @@
    ],
    "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 1 年起",
     "用到 Python/SQL"
@@ -19814,7 +19817,7 @@
    "place": "New York, NY",
    "posted": "2026-09-24",
    "url": "https://higher.gs.com/roles/185327",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3–5 年经验",
    "pay": "",
@@ -21371,9 +21374,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "ms-549799463704": {
    "key": "ms-549799463704",
@@ -22266,7 +22270,7 @@
    "place": "New York, NY",
    "posted": "2026-09-01",
    "url": "https://morganstanley.eightfold.ai/careers/job/549799441236",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "2–8 年经验",
    "pay": "$90,000 and $130,000",
@@ -22277,7 +22281,7 @@
    ],
    "match": "high",
    "why": [
-    "数据 / 分析 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 2 年起",
     "用到 Python/SQL",
@@ -22304,7 +22308,7 @@
    "place": "New York, NY",
    "posted": "2026-10-14",
    "url": "https://morganstanley.eightfold.ai/careers/job/549799496830",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "2–5 年经验",
    "pay": "$120,000 and $150,000",
@@ -22315,7 +22319,7 @@
    ],
    "match": "high",
    "why": [
-    "数据 / 分析 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 2 年起",
     "用到 Python/SQL"
@@ -23763,7 +23767,7 @@
    "place": "New York, NY",
    "posted": "2026-10-23",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803400",
-   "cat": "Markets / 结构化",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "暂时读不到公告，经验待确认",
    "pay": "",
@@ -23795,7 +23799,7 @@
    "place": "New York, NY",
    "posted": "2026-11-16",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809457",
-   "cat": "交易运营 / 风险",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "暂时读不到公告，经验待确认",
    "pay": "",
@@ -24631,9 +24635,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "citi-104034765184": {
    "key": "citi-104034765184",
@@ -24914,9 +24919,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "citi-102910130208": {
    "key": "citi-102910130208",
@@ -25973,7 +25979,7 @@
    "place": "Chicago, IL",
    "posted": "2026-12-09",
    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Chicago-222-South-Riverside-Plaza/Portfolio-Specialist--US-Wholesale_R0448167-2",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "公告未写年限",
    "pay": "$69,000 to $113,000",
@@ -26839,7 +26845,7 @@
    "place": "Westport, CT",
    "posted": "2026-09-24",
    "url": "https://job-boards.greenhouse.io/bridgewater89/jobs/8811654002",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "公告未写年限",
    "pay": "$150,000 - $200,000",
@@ -26850,7 +26856,7 @@
    ],
    "match": "mid",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称"
    ],
    "phd": false,
@@ -27114,9 +27120,10 @@
    "note": "",
    "first": "2026-12-17",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "drw-8038392": {
    "key": "drw-8038392",
@@ -28122,7 +28129,7 @@
    "place": "New York, NY",
    "posted": "2026-12-21",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Liquid-Credit-Portfolio-Analytics---Reporting--PFS---New-York_R265407",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "4–7 年经验",
    "pay": "$105,000",
@@ -28521,7 +28528,7 @@
    "place": "New York, NY",
    "posted": "",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Analytics-Specialist--Associate--Portfolio-Analytics-Group--PAG-_R266280",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "暂时读不到公告，经验待确认",
    "pay": "",
@@ -28552,7 +28559,7 @@
    "place": "New York, NY / San Francisco, CA",
    "posted": "2026-09-25",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Model-Portfolio-Solutions--MPS--Model-Portfolio-Strategist--Multi-Asset-Strategies---Solutions---MASS-_R266582",
-   "cat": "Markets / 结构化",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3 年经验",
    "pay": "$110,000",
@@ -28621,7 +28628,7 @@
    "place": "New York, NY",
    "posted": "",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Investments---Portfolio-Management---New-York_R266471",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "intern",
    "exp": "实习岗，暂时读不到公告",
    "pay": "",
@@ -29734,7 +29741,7 @@
     "提到 Economics 背景"
    ],
    "phd": false,
-   "senior": true,
+   "senior": false,
    "sp": "unknown",
    "spq": "",
    "sps": "",
@@ -29863,7 +29870,7 @@
    "place": "Newark, DE",
    "posted": "2026-12-14",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808360",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3+ 年经验",
    "pay": "",
@@ -29872,9 +29879,9 @@
     "Design and deliver high-quality solutions that enable the business to respond quickly to new requirements, opportunities, and time-sensitive requests.",
     "Partner cross-functionally with Business stakeholders, Business Management, Legal, Compliance, Operations, and Technology to document the current state, evaluate alternative approaches, and execute agreed recommendations."
    ],
-   "match": "mid",
+   "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 3 年起，略高",
     "用到 Python/SQL"
@@ -30854,7 +30861,7 @@
    "place": "Washington, DC",
    "posted": "2026-12-07",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814357",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3+ 年经验",
    "pay": "",
@@ -30863,7 +30870,7 @@
    ],
    "match": "mid",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 3 年起，略高"
    ],
@@ -30995,7 +31002,7 @@
    "place": "Plano, TX",
    "posted": "2026-12-03",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805922",
-   "cat": "交易运营 / 风险",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "1+ 年经验（优先，非硬性）",
    "pay": "",
@@ -31358,7 +31365,7 @@
    "place": "New York, NY",
    "posted": "2026-11-30",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810437",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "1+ 年经验",
    "pay": "",
@@ -31367,7 +31374,7 @@
    ],
    "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 1 年起",
     "用到 Python/SQL",
@@ -31518,7 +31525,7 @@
     "用到 Python/SQL"
    ],
    "phd": false,
-   "senior": true,
+   "senior": false,
    "sp": "unknown",
    "spq": "",
    "sps": "",
@@ -32265,7 +32272,7 @@
    "place": "New York, NY",
    "posted": "2026-11-16",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804698",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "1–2 年经验",
    "pay": "",
@@ -32276,7 +32283,7 @@
    ],
    "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 1 年起",
     "用到 Python/SQL",
@@ -32914,7 +32921,7 @@
    "place": "New York, NY",
    "posted": "2026-11-04",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806363",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "3+ 年经验",
    "pay": "",
@@ -32923,9 +32930,9 @@
     "Conduct global equity research and formulate views on companies, sectors, industries, and equity markets to help inform the investment process and generate actionable ideas for multi-asset portfolios.",
     "Support the implementation and trading process across SST’s multi-asset strategies."
    ],
-   "match": "mid",
+   "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 3 年起，略高",
     "用到 Python/SQL",
@@ -33872,9 +33879,10 @@
    "note": "",
    "first": "2026-12-19",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "jpm-210796139": {
    "key": "jpm-210796139",
@@ -34173,7 +34181,7 @@
    "place": "New York, NY",
    "posted": "2026-09-21",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792265",
-   "cat": "交易运营 / 风险",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "5+ 年经验",
    "pay": "",
@@ -34184,7 +34192,7 @@
    ],
    "match": "low",
    "why": [
-    "交易运营 / 风险 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 5 年起，偏高",
     "用到 Python/SQL",
@@ -34574,7 +34582,7 @@
    "place": "Boston, MA",
    "posted": "2026-08-05",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775966",
-   "cat": "数据 / 分析",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "6+ 年经验",
    "pay": "",
@@ -35139,21 +35147,21 @@
    "url": "https://job-boards.greenhouse.io/xtxmarketstechnologies/jobs/7822649003",
    "cat": "交易运营 / 风险",
    "type": "full",
-   "exp": "5 年经验",
+   "exp": "1–5 年经验",
    "pay": "$160,000 to $200,000",
    "duties": [
     "Trade support, including daily reconciliations of cash, positions, and trading activity.",
     "Liaise with counterparties and exchanges on daily issues.",
     "Build and maintain automated processes in Go."
    ],
-   "match": "low",
+   "match": "high",
    "why": [
     "交易运营 / 风险 方向",
-    "经验要求 5 年起，偏高",
+    "经验要求 1 年起",
     "用到 Python/SQL"
    ],
    "phd": false,
-   "senior": true,
+   "senior": false,
    "sp": "varies",
    "spq": "Visa & Immigration Support（列在员工福利中，没有说明是否适用于美国岗位）",
    "sps": "company",
@@ -35332,7 +35340,7 @@
    "place": "Greenwich, CT",
    "posted": "2026-06-10",
    "url": "https://careers.aqr.com/jobs?gh_jid=7995183&gh_jid=7995183",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "0–2 年经验",
    "pay": "$140,000 to $160,000",
@@ -35343,7 +35351,7 @@
    ],
    "match": "high",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "经验要求 0 年起",
     "用到 Python/SQL",
@@ -35513,7 +35521,7 @@
    "place": "New York, NY",
    "posted": "2026-12-21",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808330",
-   "cat": "Markets / 结构化",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "公告未写年限",
    "pay": "",
@@ -35524,7 +35532,7 @@
    ],
    "match": "high",
    "why": [
-    "Markets / 结构化 方向",
+    "Portfolio / 估值 方向",
     "初级职称",
     "用到 Python/SQL",
     "提到 Economics 背景"
@@ -35744,9 +35752,10 @@
    "note": "",
    "first": "2026-12-21",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "citi-104892113424": {
    "key": "citi-104892113424",
@@ -35851,9 +35860,10 @@
    "note": "",
    "first": "2026-12-21",
    "last": "2026-12-28",
-   "open": true,
+   "open": false,
    "reopened": "",
-   "verified": true
+   "verified": true,
+   "closed": "2026-12-28"
   },
   "bam-REQ8644": {
    "key": "bam-REQ8644",
@@ -36665,7 +36675,7 @@
    "place": "New York, NY",
    "posted": "2026-12-22",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782862",
-   "cat": "投资 / 组合",
+   "cat": "Portfolio / 估值",
    "type": "full",
    "exp": "公告未写年限",
    "pay": "",
@@ -36676,7 +36686,7 @@
    ],
    "match": "mid",
    "why": [
-    "投资 / 组合 方向",
+    "Portfolio / 估值 方向",
     "初级职称"
    ],
    "phd": false,
@@ -37237,6 +37247,122 @@
     "投资 / 组合 方向",
     "初级职称",
     "经验要求 2 年起"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "twosigma-quantitative-researcher": {
+   "key": "twosigma-quantitative-researcher",
+   "co": "twosigma",
+   "title": "Quantitative Researcher",
+   "dept": "",
+   "loc": "New York, NY",
+   "place": "New York, NY",
+   "posted": "2026-12-11",
+   "url": "https://builtin.com/job/quantitative-researcher/13179348",
+   "cat": "量化 / 交易",
+   "type": "full",
+   "exp": "公告未写年限",
+   "pay": "$165,000 and $325,000",
+   "duties": [],
+   "match": "low",
+   "why": [
+    "量化 / 交易 方向",
+    "用到 Python/SQL"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "第三方没有给出官网链接，请到公司官网搜索同名岗位",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "open": false,
+   "reopened": "",
+   "verified": true,
+   "xv": "closed",
+   "xs": [
+    {
+     "src": "Built In",
+     "link": "https://builtin.com/job/quantitative-researcher/13179348",
+     "state": "removed",
+     "date": "2026-12-24",
+     "seen": "2026-12-28"
+    }
+   ],
+   "closed": "2026-12-24"
+  },
+  "jpm-210803461": {
+   "key": "jpm-210803461",
+   "co": "jpm",
+   "title": "PricingDirect Evaluator - High Yield Fixed Income - Analyst",
+   "dept": "",
+   "loc": "New York, NY",
+   "place": "New York, NY",
+   "posted": "2026-10-29",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803461",
+   "cat": "Portfolio / 估值",
+   "type": "full",
+   "exp": "公告未写年限",
+   "pay": "",
+   "duties": [
+    "Generate daily valuations across multiple market closes, including market data collection and analysis, price generation, quality control, and responses to client queries",
+    "Monitor markets and produce real-time pricing updates as needed",
+    "Develop and maintain statistical and machine learning models to improve pricing and quality control processes"
+   ],
+   "match": "high",
+   "why": [
+    "Portfolio / 估值 方向",
+    "初级职称",
+    "用到 Python/SQL",
+    "提到 Economics 背景"
+   ],
+   "phd": false,
+   "senior": false,
+   "sp": "unknown",
+   "spq": "",
+   "sps": "",
+   "note": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "open": true,
+   "reopened": "",
+   "verified": true
+  },
+  "citi-105179539120": {
+   "key": "citi-105179539120",
+   "co": "citi",
+   "title": "Rates Vol Desk Quantitative Analyst",
+   "dept": "",
+   "loc": "New York, NY",
+   "place": "New York, NY",
+   "posted": "2026-12-28",
+   "url": "https://jobs.citi.com/job/new-york/rates-vol-desk-quantitative-analyst/287/105179539120",
+   "cat": "数据 / 分析",
+   "type": "full",
+   "exp": "3–5 年经验",
+   "pay": "$150,000 - $175,000",
+   "duties": [
+    "Develop programs and tools to process, analyze, and visualize trading desk data, enabling faster and more informed decision-making across the team.",
+    "Support the management of a rates trading book by delivering quantitative analysis that assists with revenue generation and risk management.",
+    "Collaborate closely with traders, sales, research, and desk analysts to support franchise development and anticipate client demand across relevant products and markets."
+   ],
+   "match": "high",
+   "why": [
+    "数据 / 分析 方向",
+    "初级职称",
+    "经验要求 3 年起，略高",
+    "用到 Python/SQL"
    ],
    "phd": false,
    "senior": false,
@@ -38767,48 +38893,6 @@
    "open": true,
    "reopened": "",
    "verified": true
-  },
-  "twosigma-quantitative-researcher": {
-   "key": "twosigma-quantitative-researcher",
-   "co": "twosigma",
-   "title": "Quantitative Researcher",
-   "dept": "",
-   "loc": "New York, NY",
-   "place": "New York, NY",
-   "posted": "2026-12-11",
-   "url": "https://builtin.com/job/quantitative-researcher/13179348",
-   "cat": "量化 / 交易",
-   "type": "full",
-   "exp": "公告未写年限",
-   "pay": "$165,000 and $325,000",
-   "duties": [],
-   "match": "low",
-   "why": [
-    "量化 / 交易 方向",
-    "用到 Python/SQL"
-   ],
-   "phd": false,
-   "senior": false,
-   "sp": "unknown",
-   "spq": "",
-   "sps": "",
-   "note": "第三方没有给出官网链接，请到公司官网搜索同名岗位",
-   "first": "2026-12-28",
-   "last": "2026-12-28",
-   "open": false,
-   "reopened": "",
-   "verified": true,
-   "xv": "closed",
-   "xs": [
-    {
-     "src": "Built In",
-     "link": "https://builtin.com/job/quantitative-researcher/13179348",
-     "state": "removed",
-     "date": "2026-12-24",
-     "seen": "2026-12-28"
-    }
-   ],
-   "closed": "2026-12-24"
   }
  },
  "started": "2026-12-17",
@@ -38840,5 +38924,5 @@
   "ubs",
   "xtx"
  ],
- "full": ""
+ "full": "2026-12-28"
 }
