@@ -19,7 +19,7 @@ def gently(get, gap=0.8):
     return slow
 
 def sync():
-    for wait in (0, 15, 30, 60, 120):   # the network can need a moment after the computer wakes up
+    for wait in (0, 15, 30, 60, 120, 300, 600):   # the network can need a moment after the computer wakes up
         time.sleep(wait)
         try: git("fetch", "-q", "origin", "main"); git("reset", "-q", "--hard", "origin/main"); return
         except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e: err = e
