@@ -11,7 +11,7 @@ TODAY = dt.date.today()
 R = lambda p: re.compile(p, re.I)
 
 def get(url, body=None, retry=2):
-    cmd = ["curl", "-sSL", "--fail", "--retry", str(retry), "-m", "60", "--compressed", url]
+    cmd = ["/usr/bin/curl", "-sSL", "--fail", "--retry", str(retry), "-m", "60", "--compressed", url]
     if body is not None:
         cmd += ["-H", "Content-Type: application/json", "-d", json.dumps(body)]
     return subprocess.run(cmd, check=True, capture_output=True).stdout.decode("utf-8", "replace")
