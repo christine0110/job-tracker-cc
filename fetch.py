@@ -135,7 +135,9 @@ def us_first(loc):
     parts = [x.strip() for x in re.split(r"[;|]", loc) if x.strip()]
     return "; ".join(sorted(dict.fromkeys(parts), key=lambda x: not US.search(x)))
 def category(t): return next((n for n, r in CATS if r.search(t)), None)
+SKIP = R(r"^(?=.*2028)(?=.*(\bsummer\b|\bintern(ship)?s?\b))")   # the user does not want 2028 summer programmes
 def relevant(t):
+    if SKIP.search(t): return False
     if R(r"fund[- ]?flows?\b").search(t): return True
     if BLOCK.search(t) and not R(r"data (sourcing|strateg)").search(t): return False
     if ENG.search(t) and not ENG_OK.search(t): return False
@@ -330,6 +332,7 @@ def apply_pc(pc, cos, old):
 def finish(state, old, cos, day):
     cutoff = (TODAY - dt.timedelta(30)).isoformat()
     for k in [k for k, p in old.items() if not p["open"] and p["closed"] < cutoff]: del old[k]
+    for k in [k for k, p in old.items() if SKIP.search(p["title"])]: del old[k]
     for p in old.values():   # rows a source could not refresh today
         if category(p["title"]) == "Portfolio / 估值": p["cat"] = "Portfolio / 估值"
     for p in old.values():   # rows closed before these fields existed
